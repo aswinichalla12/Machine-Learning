@@ -1,0 +1,1001 @@
+Age,Monthly_Income,Education,Employment_Type,Loan_Approved
+59,64327,Postgraduate,Salaried,1
+49,88904,Graduate,Salaried,0
+35,23797,Graduate,Salaried,0
+28,67882,Graduate,Unemployed,0
+41,33718,Postgraduate,Unemployed,0
+59,54560,Graduate,Self-Employed,0
+39,96589,Graduate,Salaried,1
+43,42116,Graduate,Unemployed,0
+31,56244,Postgraduate,Salaried,1
+31,21645,Graduate,Self-Employed,0
+44,67523,Graduate,Salaried,0
+56,39256,Graduate,Self-Employed,0
+60,73173,Postgraduate,Salaried,0
+44,57430,High School,Unemployed,0
+23,59282,Graduate,Unemployed,0
+42,83374,High School,Salaried,1
+22,88244,Graduate,Salaried,0
+44,31694,Graduate,Unemployed,0
+50,76264,Graduate,Salaried,0
+58,95060,Graduate,Unemployed,0
+22,117416,Graduate,Salaried,0
+41,77545,Graduate,Salaried,0
+53,59224,High School,Salaried,0
+32,117945,Graduate,Salaried,1
+42,33224,High School,Self-Employed,0
+45,60738,High School,Salaried,0
+47,45150,Graduate,Salaried,0
+48,83731,Graduate,Salaried,0
+36,69688,Graduate,Salaried,1
+35,119929,Graduate,Unemployed,1
+23,93509,Graduate,Unemployed,0
+57,28577,Postgraduate,Salaried,0
+27,28070,Graduate,Self-Employed,0
+41,28666,Graduate,Self-Employed,0
+29,77761,High School,Salaried,1
+59,56368,Graduate,Unemployed,0
+38,26783,Graduate,Salaried,0
+24,61914,Graduate,Salaried,0
+45,90507,Graduate,Unemployed,1
+34,99026,Graduate,Salaried,0
+29,87526,Graduate,Self-Employed,1
+46,90835,Graduate,Unemployed,0
+22,65765,Postgraduate,Salaried,0
+40,39956,Graduate,Unemployed,0
+48,107895,Postgraduate,Salaried,0
+27,66240,High School,Salaried,0
+28,57148,High School,Self-Employed,0
+55,114270,High School,Unemployed,1
+34,24757,Graduate,Salaried,0
+37,39097,Postgraduate,Salaried,0
+56,30395,High School,Self-Employed,0
+60,36241,Postgraduate,Self-Employed,0
+24,47696,High School,Self-Employed,0
+22,90480,Postgraduate,Salaried,0
+26,66163,Graduate,Salaried,0
+24,39816,High School,Salaried,0
+49,69840,Graduate,Self-Employed,0
+38,72853,High School,Salaried,0
+46,44917,High School,Salaried,1
+54,116731,Graduate,Unemployed,1
+30,41566,Postgraduate,Salaried,1
+56,95452,Graduate,Unemployed,0
+34,82823,Graduate,Self-Employed,0
+51,40806,Graduate,Self-Employed,0
+35,95520,Graduate,Salaried,0
+28,21759,High School,Salaried,0
+34,61949,Graduate,Self-Employed,0
+43,112374,High School,Self-Employed,0
+60,22482,High School,Self-Employed,0
+41,44442,Graduate,Salaried,0
+36,53719,High School,Self-Employed,0
+38,78066,Graduate,Self-Employed,0
+44,113501,Graduate,Self-Employed,0
+46,22079,High School,Self-Employed,0
+45,22717,Graduate,Self-Employed,0
+49,79676,High School,Self-Employed,0
+35,47952,Postgraduate,Salaried,1
+21,106444,Graduate,Salaried,0
+45,62460,Postgraduate,Salaried,0
+27,110397,Graduate,Salaried,0
+29,92847,High School,Salaried,0
+44,113607,Graduate,Salaried,1
+21,109106,Postgraduate,Salaried,1
+28,38449,Graduate,Salaried,0
+44,53536,Postgraduate,Self-Employed,0
+31,84077,Postgraduate,Unemployed,0
+37,58258,High School,Salaried,0
+28,68302,High School,Unemployed,0
+55,48865,Graduate,Salaried,0
+55,26645,Graduate,Salaried,0
+53,58000,Postgraduate,Salaried,0
+25,46737,Postgraduate,Salaried,0
+59,31485,Graduate,Self-Employed,0
+48,58565,High School,Self-Employed,0
+27,45522,Graduate,Salaried,0
+29,85155,High School,Salaried,0
+28,75168,Postgraduate,Salaried,0
+32,72487,Graduate,Salaried,0
+54,32342,Graduate,Salaried,0
+53,60806,High School,Salaried,0
+43,68770,Graduate,Self-Employed,0
+44,98623,Graduate,Unemployed,0
+57,119785,Graduate,Salaried,1
+55,95629,High School,Unemployed,0
+60,72603,Graduate,Salaried,1
+42,101974,Postgraduate,Salaried,0
+47,46399,High School,Salaried,0
+55,105382,High School,Self-Employed,0
+21,101244,High School,Unemployed,0
+55,96534,Graduate,Self-Employed,0
+57,75106,Graduate,Salaried,1
+34,50678,Graduate,Self-Employed,0
+23,96218,High School,Salaried,0
+21,83230,Graduate,Unemployed,0
+25,94055,Graduate,Salaried,0
+46,76373,Graduate,Salaried,1
+34,51480,Postgraduate,Salaried,0
+59,105230,High School,Self-Employed,0
+47,88836,Graduate,Salaried,0
+29,92258,Graduate,Self-Employed,0
+35,59986,Graduate,Salaried,0
+35,44160,Graduate,Self-Employed,0
+46,105595,Graduate,Self-Employed,1
+33,99111,Postgraduate,Self-Employed,0
+52,84929,High School,Salaried,0
+59,93506,High School,Salaried,0
+52,54911,Graduate,Salaried,0
+24,107127,Graduate,Self-Employed,0
+50,51821,High School,Salaried,0
+57,95039,High School,Salaried,0
+43,80535,High School,Salaried,0
+59,104458,Postgraduate,Salaried,1
+35,32175,High School,Self-Employed,0
+49,74771,Graduate,Salaried,0
+56,106925,High School,Self-Employed,0
+33,86358,Graduate,Salaried,0
+52,37327,High School,Salaried,0
+27,67057,Graduate,Salaried,0
+42,26150,High School,Salaried,0
+48,24425,Postgraduate,Salaried,0
+22,36032,High School,Self-Employed,0
+26,22198,Graduate,Salaried,1
+48,80500,Postgraduate,Self-Employed,0
+48,73394,Graduate,Salaried,0
+40,40079,Graduate,Salaried,0
+50,56220,Graduate,Self-Employed,0
+31,61874,Graduate,Salaried,0
+48,33859,Graduate,Salaried,0
+45,70460,Postgraduate,Salaried,0
+59,51419,Graduate,Salaried,1
+53,28705,Graduate,Self-Employed,0
+21,62880,Graduate,Salaried,0
+47,43236,Graduate,Self-Employed,0
+33,107955,High School,Unemployed,0
+23,105514,Graduate,Salaried,0
+59,35358,Postgraduate,Unemployed,0
+26,119713,High School,Salaried,0
+28,114914,Graduate,Unemployed,0
+47,96918,High School,Salaried,0
+29,34596,Graduate,Self-Employed,0
+57,53572,High School,Salaried,0
+53,98757,Graduate,Salaried,1
+44,21279,Graduate,Self-Employed,0
+35,83197,Graduate,Self-Employed,0
+52,82516,Graduate,Salaried,0
+52,27083,Graduate,Salaried,0
+44,37771,Postgraduate,Self-Employed,0
+32,49975,High School,Self-Employed,0
+59,65648,Graduate,Unemployed,1
+22,68285,High School,Self-Employed,0
+23,39063,Postgraduate,Unemployed,0
+57,87642,Postgraduate,Self-Employed,0
+37,110093,Graduate,Salaried,0
+22,106143,Postgraduate,Salaried,1
+22,57599,Graduate,Self-Employed,0
+48,71920,Graduate,Self-Employed,0
+43,48529,High School,Salaried,0
+57,55954,Graduate,Salaried,0
+52,47856,High School,Unemployed,0
+53,22573,Postgraduate,Salaried,0
+21,98344,Graduate,Salaried,0
+39,55367,Graduate,Salaried,1
+22,119608,High School,Salaried,0
+46,80774,Graduate,Salaried,0
+52,43752,High School,Salaried,0
+26,75029,Graduate,Salaried,0
+52,37685,High School,Self-Employed,0
+24,71693,Postgraduate,Salaried,0
+31,75961,Graduate,Self-Employed,0
+37,96908,Graduate,Unemployed,0
+58,94532,Graduate,Salaried,1
+44,101994,Graduate,Self-Employed,1
+25,76133,Graduate,Salaried,0
+54,117425,Graduate,Unemployed,0
+26,81268,Postgraduate,Salaried,0
+42,112201,Graduate,Self-Employed,0
+31,58243,Postgraduate,Self-Employed,0
+36,77384,Postgraduate,Salaried,0
+53,51653,High School,Salaried,0
+29,46657,Postgraduate,Self-Employed,0
+26,59952,High School,Self-Employed,0
+36,42180,Postgraduate,Salaried,0
+49,117432,Graduate,Self-Employed,0
+23,98411,Postgraduate,Salaried,0
+40,21622,Postgraduate,Self-Employed,0
+56,68756,Postgraduate,Salaried,0
+39,60809,Graduate,Unemployed,0
+46,36725,Graduate,Salaried,0
+23,81396,High School,Salaried,0
+39,71226,Graduate,Salaried,0
+40,101182,High School,Salaried,1
+52,102565,Graduate,Salaried,0
+27,49402,Graduate,Salaried,0
+53,24263,Postgraduate,Self-Employed,0
+60,116523,Graduate,Salaried,0
+59,66828,Postgraduate,Salaried,0
+38,67924,High School,Salaried,0
+60,94182,Postgraduate,Salaried,1
+21,113065,Postgraduate,Salaried,1
+31,79052,Graduate,Salaried,0
+48,31664,Graduate,Salaried,0
+45,55737,Graduate,Salaried,0
+43,109563,High School,Salaried,1
+51,49373,Graduate,Salaried,0
+50,56397,Graduate,Salaried,0
+55,106145,High School,Salaried,0
+27,58709,Graduate,Unemployed,0
+36,81120,High School,Salaried,0
+46,39250,High School,Self-Employed,1
+22,41172,High School,Salaried,0
+21,31555,Postgraduate,Self-Employed,0
+32,107410,Graduate,Self-Employed,0
+25,98617,Postgraduate,Salaried,0
+57,73276,Graduate,Unemployed,0
+52,77492,Graduate,Salaried,0
+29,73002,Graduate,Salaried,1
+55,109599,Graduate,Self-Employed,1
+39,92355,High School,Self-Employed,1
+36,111248,Graduate,Salaried,1
+23,44762,High School,Salaried,0
+40,31046,Graduate,Salaried,0
+44,116999,Graduate,Salaried,0
+53,48769,High School,Self-Employed,0
+44,73302,High School,Salaried,0
+31,43150,Graduate,Salaried,0
+28,88247,Graduate,Salaried,0
+56,24853,High School,Salaried,1
+58,114613,Postgraduate,Salaried,1
+60,109399,High School,Self-Employed,0
+40,41792,Graduate,Unemployed,0
+55,79129,Postgraduate,Self-Employed,0
+45,94478,High School,Salaried,0
+55,87298,High School,Unemployed,0
+45,51987,High School,Self-Employed,0
+49,35850,Graduate,Self-Employed,1
+38,32112,High School,Salaried,0
+38,44058,Graduate,Salaried,0
+22,65420,High School,Salaried,0
+55,58890,Graduate,Salaried,0
+36,86017,Postgraduate,Salaried,0
+56,67304,Postgraduate,Salaried,0
+53,52921,Graduate,Salaried,0
+24,21524,Graduate,Self-Employed,0
+53,35048,Graduate,Salaried,1
+34,55111,Graduate,Salaried,0
+41,57904,Graduate,Unemployed,0
+40,74912,High School,Unemployed,0
+28,54008,Postgraduate,Self-Employed,0
+27,20060,Graduate,Unemployed,0
+23,94666,High School,Salaried,0
+37,103559,Graduate,Unemployed,0
+53,75337,Graduate,Salaried,0
+32,33350,Postgraduate,Salaried,1
+42,44354,Graduate,Salaried,0
+42,65186,Graduate,Salaried,0
+50,48145,High School,Salaried,0
+58,54020,Graduate,Self-Employed,0
+58,106123,Graduate,Self-Employed,0
+28,95186,High School,Salaried,0
+47,105469,High School,Salaried,0
+47,40581,Graduate,Self-Employed,0
+54,108929,High School,Self-Employed,1
+41,43051,Graduate,Salaried,1
+50,71474,High School,Self-Employed,1
+53,111748,High School,Salaried,0
+48,89626,High School,Salaried,0
+53,26960,Postgraduate,Unemployed,0
+25,55772,Postgraduate,Salaried,0
+39,41520,Postgraduate,Salaried,0
+24,69481,Graduate,Unemployed,0
+55,56408,High School,Self-Employed,0
+37,114006,Graduate,Salaried,1
+48,77134,Graduate,Salaried,0
+50,40491,Postgraduate,Salaried,0
+49,21341,High School,Self-Employed,0
+26,64623,Graduate,Salaried,0
+55,110327,High School,Salaried,0
+57,20338,Graduate,Unemployed,0
+44,91431,Graduate,Salaried,0
+49,32254,Graduate,Salaried,0
+51,71860,Graduate,Salaried,0
+55,31344,Graduate,Self-Employed,0
+53,21750,Graduate,Salaried,0
+41,74756,Graduate,Salaried,1
+52,87957,Postgraduate,Self-Employed,0
+43,78053,Postgraduate,Salaried,1
+53,90855,Graduate,Salaried,1
+23,35896,Graduate,Salaried,0
+38,75761,Graduate,Salaried,1
+45,82552,Graduate,Salaried,0
+51,97454,High School,Salaried,0
+23,110600,Postgraduate,Salaried,1
+60,47935,High School,Salaried,0
+44,57641,Postgraduate,Self-Employed,0
+52,49711,Graduate,Unemployed,0
+42,90342,Graduate,Self-Employed,1
+43,32182,Graduate,Unemployed,0
+22,107833,Postgraduate,Salaried,0
+47,76276,Graduate,Unemployed,0
+22,39541,Graduate,Salaried,0
+46,114457,High School,Unemployed,0
+37,102310,Graduate,Unemployed,1
+60,64813,High School,Self-Employed,0
+53,57198,Graduate,Unemployed,0
+29,28820,Graduate,Salaried,0
+59,44070,Graduate,Salaried,0
+49,89768,High School,Salaried,0
+46,31122,High School,Salaried,0
+55,100559,Graduate,Salaried,0
+45,93543,High School,Self-Employed,0
+44,103441,High School,Unemployed,0
+33,61786,High School,Salaried,0
+27,114934,Postgraduate,Self-Employed,0
+56,119804,Graduate,Unemployed,1
+40,26737,Graduate,Unemployed,0
+21,56062,High School,Unemployed,0
+28,74237,Graduate,Salaried,0
+36,71571,Graduate,Unemployed,1
+34,45510,Graduate,Self-Employed,0
+32,39426,High School,Salaried,0
+43,57265,High School,Salaried,0
+35,37850,High School,Self-Employed,0
+48,86150,Graduate,Salaried,1
+54,107312,Graduate,Self-Employed,0
+22,109613,High School,Self-Employed,0
+52,94910,High School,Salaried,0
+43,72375,High School,Salaried,0
+42,55435,Postgraduate,Self-Employed,0
+45,116443,High School,Salaried,0
+42,77132,Graduate,Salaried,1
+42,98945,Graduate,Salaried,1
+26,102050,Graduate,Salaried,0
+35,115402,High School,Unemployed,0
+57,22983,High School,Salaried,0
+53,117241,Graduate,Self-Employed,1
+28,40662,Graduate,Salaried,0
+25,43510,Graduate,Salaried,0
+59,98187,Graduate,Self-Employed,0
+24,60998,High School,Self-Employed,0
+26,76846,Postgraduate,Salaried,0
+52,114071,Graduate,Salaried,0
+50,26640,High School,Salaried,0
+55,64547,Postgraduate,Salaried,0
+60,74620,Graduate,Self-Employed,1
+36,35317,Graduate,Salaried,0
+33,27564,Graduate,Salaried,0
+50,47345,Postgraduate,Salaried,0
+39,114223,Graduate,Unemployed,0
+37,99273,High School,Unemployed,0
+39,94859,Graduate,Salaried,0
+48,100765,Postgraduate,Self-Employed,1
+46,94038,High School,Salaried,0
+57,72393,Graduate,Salaried,0
+46,86081,Graduate,Self-Employed,0
+43,49430,Graduate,Unemployed,0
+29,95532,Graduate,Unemployed,0
+32,47788,Postgraduate,Salaried,0
+21,115505,High School,Salaried,0
+21,68543,High School,Self-Employed,1
+54,33919,High School,Salaried,0
+52,89346,Postgraduate,Salaried,0
+45,116122,Graduate,Salaried,1
+60,59974,High School,Self-Employed,0
+21,36371,Postgraduate,Salaried,0
+36,65084,Postgraduate,Salaried,0
+59,49629,Postgraduate,Unemployed,1
+25,71184,Postgraduate,Salaried,0
+42,81916,High School,Salaried,0
+49,93972,Graduate,Salaried,0
+23,82187,Graduate,Salaried,0
+32,32984,Postgraduate,Salaried,0
+46,53039,Graduate,Salaried,1
+36,105431,Graduate,Unemployed,0
+57,103691,Graduate,Salaried,0
+42,78606,High School,Unemployed,0
+49,30616,Graduate,Salaried,0
+34,70072,Postgraduate,Salaried,0
+48,44574,Postgraduate,Salaried,0
+25,23430,High School,Salaried,0
+50,32676,High School,Self-Employed,0
+25,30816,High School,Salaried,0
+32,52733,Graduate,Salaried,0
+36,105680,Postgraduate,Unemployed,0
+46,22050,High School,Unemployed,0
+46,53933,Graduate,Unemployed,0
+41,44951,Postgraduate,Salaried,1
+59,52413,Graduate,Self-Employed,0
+56,54801,Graduate,Salaried,0
+53,75619,Graduate,Salaried,0
+50,52913,Graduate,Salaried,1
+57,60600,High School,Salaried,0
+43,77775,Graduate,Salaried,0
+30,110816,Graduate,Salaried,0
+25,110093,Postgraduate,Unemployed,0
+56,55400,Graduate,Salaried,1
+54,24494,Graduate,Salaried,0
+51,100688,High School,Salaried,1
+30,109431,Graduate,Unemployed,1
+39,94691,High School,Salaried,1
+52,117419,High School,Salaried,1
+21,63001,Graduate,Self-Employed,0
+25,87364,Postgraduate,Self-Employed,0
+24,65028,High School,Salaried,0
+36,117659,Graduate,Self-Employed,0
+44,57573,Postgraduate,Self-Employed,0
+36,20806,High School,Self-Employed,0
+22,76638,Graduate,Salaried,0
+48,49757,Graduate,Unemployed,0
+52,54636,Graduate,Salaried,0
+47,100097,High School,Salaried,1
+40,68280,Graduate,Salaried,0
+44,44262,Graduate,Salaried,0
+32,100435,Graduate,Salaried,0
+55,82211,High School,Self-Employed,0
+53,74842,Graduate,Salaried,1
+53,76979,High School,Salaried,0
+57,101470,Graduate,Salaried,0
+32,58197,High School,Salaried,0
+23,61844,Postgraduate,Unemployed,0
+21,84754,Graduate,Salaried,0
+53,54157,Graduate,Salaried,0
+60,97129,High School,Salaried,0
+30,60042,Graduate,Salaried,0
+49,81665,Postgraduate,Salaried,0
+33,102856,Postgraduate,Self-Employed,0
+32,47376,Graduate,Unemployed,1
+51,75554,Graduate,Salaried,1
+22,34199,Graduate,Self-Employed,0
+55,101412,Postgraduate,Self-Employed,0
+43,70948,Graduate,Self-Employed,0
+37,93781,Graduate,Salaried,0
+46,92750,Graduate,Salaried,1
+28,86262,Graduate,Salaried,1
+49,66600,High School,Self-Employed,0
+46,96898,Graduate,Self-Employed,1
+30,82483,Graduate,Salaried,0
+46,38297,Graduate,Salaried,1
+54,50448,High School,Unemployed,0
+27,46172,Graduate,Self-Employed,0
+24,62874,Graduate,Unemployed,0
+31,27657,Graduate,Self-Employed,0
+49,104386,High School,Salaried,0
+56,45425,Graduate,Salaried,1
+45,46685,Graduate,Self-Employed,0
+41,44578,Graduate,Salaried,0
+56,48831,Graduate,Salaried,0
+30,27906,Graduate,Self-Employed,0
+57,81413,Postgraduate,Salaried,0
+29,74028,High School,Self-Employed,0
+44,27287,Postgraduate,Salaried,0
+55,53660,Graduate,Unemployed,0
+55,95758,High School,Salaried,0
+56,80504,High School,Salaried,0
+38,79720,Graduate,Self-Employed,1
+59,54701,Graduate,Salaried,0
+52,103300,Graduate,Self-Employed,0
+44,37674,Graduate,Self-Employed,0
+43,103560,Graduate,Salaried,0
+52,43874,Graduate,Salaried,0
+57,63642,High School,Salaried,0
+32,117820,Graduate,Salaried,0
+33,85160,Graduate,Unemployed,0
+43,37602,High School,Self-Employed,0
+45,108801,High School,Self-Employed,1
+55,45931,Graduate,Self-Employed,1
+50,114377,Graduate,Salaried,1
+37,49192,Postgraduate,Unemployed,0
+40,66542,Postgraduate,Self-Employed,1
+45,62520,Graduate,Self-Employed,1
+42,84772,Graduate,Unemployed,0
+33,78762,Graduate,Salaried,0
+39,70106,Graduate,Self-Employed,0
+56,101121,High School,Salaried,0
+32,45559,Graduate,Salaried,0
+39,53742,Postgraduate,Salaried,0
+32,89669,Graduate,Unemployed,0
+29,100199,Graduate,Unemployed,0
+27,41754,Graduate,Self-Employed,0
+48,23972,High School,Self-Employed,0
+34,90831,Graduate,Salaried,0
+51,61873,Graduate,Unemployed,0
+39,114661,High School,Salaried,0
+36,29903,High School,Salaried,1
+25,23020,Postgraduate,Salaried,0
+55,61755,High School,Self-Employed,0
+32,105956,Graduate,Self-Employed,0
+45,106988,High School,Salaried,0
+41,65648,Postgraduate,Salaried,1
+56,29516,High School,Self-Employed,0
+43,22396,Graduate,Salaried,0
+36,104082,Postgraduate,Self-Employed,0
+59,39129,Postgraduate,Unemployed,0
+59,21591,High School,Salaried,0
+34,31303,Postgraduate,Salaried,0
+51,50561,Graduate,Self-Employed,0
+25,91719,Graduate,Self-Employed,0
+55,112108,High School,Salaried,1
+43,119616,High School,Unemployed,1
+49,106231,Graduate,Salaried,0
+31,27314,Graduate,Salaried,0
+38,39623,Graduate,Self-Employed,0
+32,87675,Graduate,Unemployed,0
+29,116826,Graduate,Salaried,0
+30,85082,High School,Self-Employed,0
+37,103624,Graduate,Salaried,1
+58,53130,High School,Salaried,0
+27,71756,Graduate,Salaried,0
+33,117624,Graduate,Unemployed,0
+60,46292,Postgraduate,Salaried,0
+29,106206,High School,Salaried,0
+47,89274,High School,Salaried,0
+22,22469,High School,Unemployed,0
+25,73947,High School,Self-Employed,0
+49,42534,High School,Self-Employed,0
+57,83620,Postgraduate,Salaried,0
+58,68874,High School,Self-Employed,0
+39,69708,High School,Salaried,0
+28,94553,Graduate,Self-Employed,0
+21,88344,Graduate,Unemployed,0
+42,69138,Graduate,Salaried,0
+37,74302,High School,Self-Employed,0
+27,67638,Graduate,Salaried,0
+45,98249,High School,Salaried,0
+24,22719,High School,Salaried,0
+56,42890,Postgraduate,Salaried,0
+26,97236,High School,Salaried,0
+51,56509,Graduate,Self-Employed,0
+39,62534,Graduate,Salaried,0
+59,112241,Graduate,Self-Employed,0
+47,38787,Postgraduate,Salaried,1
+30,68845,High School,Salaried,0
+46,77932,Graduate,Self-Employed,0
+39,112124,Postgraduate,Salaried,1
+59,111659,Graduate,Salaried,1
+23,53062,Postgraduate,Self-Employed,0
+33,95713,High School,Salaried,0
+48,107263,Graduate,Salaried,1
+40,115756,High School,Salaried,1
+48,80461,Graduate,Unemployed,0
+28,95418,Postgraduate,Self-Employed,0
+59,86672,High School,Self-Employed,0
+21,54832,Graduate,Self-Employed,0
+23,51966,High School,Salaried,0
+33,92545,Graduate,Salaried,0
+48,32987,Graduate,Self-Employed,0
+45,57311,Postgraduate,Salaried,1
+53,51575,Graduate,Salaried,0
+58,83852,Graduate,Salaried,1
+26,21007,High School,Salaried,1
+52,90981,High School,Unemployed,0
+41,96242,High School,Salaried,0
+36,67517,High School,Salaried,0
+41,49257,Postgraduate,Salaried,1
+31,107272,Graduate,Unemployed,0
+57,62207,Graduate,Salaried,0
+56,33281,High School,Salaried,0
+55,81246,Postgraduate,Self-Employed,0
+39,21435,Graduate,Self-Employed,0
+40,118875,High School,Salaried,0
+38,111357,Graduate,Salaried,0
+34,46660,Graduate,Salaried,0
+35,25084,High School,Salaried,0
+51,102197,Graduate,Salaried,1
+21,33507,Graduate,Salaried,0
+23,92595,High School,Salaried,0
+36,103807,Postgraduate,Salaried,1
+43,65539,Postgraduate,Self-Employed,1
+31,27491,Graduate,Unemployed,0
+32,70192,Graduate,Self-Employed,0
+30,100395,Graduate,Salaried,0
+52,83888,Graduate,Salaried,1
+36,93609,Graduate,Unemployed,1
+28,29077,High School,Salaried,0
+58,40953,Graduate,Salaried,0
+32,96919,Postgraduate,Salaried,1
+44,87889,Graduate,Self-Employed,0
+48,43821,High School,Self-Employed,0
+28,57567,Graduate,Salaried,0
+48,44860,High School,Salaried,0
+56,41195,High School,Unemployed,1
+46,97475,High School,Salaried,0
+28,110874,Graduate,Self-Employed,1
+48,107266,Graduate,Self-Employed,0
+48,41427,Graduate,Self-Employed,0
+57,47083,High School,Salaried,0
+56,107046,Postgraduate,Salaried,1
+47,77372,Postgraduate,Salaried,1
+37,64064,Postgraduate,Unemployed,0
+29,27813,High School,Unemployed,0
+53,51598,Graduate,Salaried,0
+40,113106,Postgraduate,Salaried,0
+33,47082,Graduate,Unemployed,0
+48,49241,High School,Self-Employed,0
+49,116214,High School,Unemployed,0
+33,64569,Graduate,Salaried,0
+55,31745,Postgraduate,Salaried,0
+26,46029,Graduate,Self-Employed,0
+38,33025,Graduate,Self-Employed,0
+25,34288,High School,Salaried,0
+45,109186,Graduate,Salaried,1
+22,26540,Postgraduate,Salaried,0
+30,117768,Graduate,Salaried,0
+50,101958,Graduate,Salaried,1
+25,88878,Postgraduate,Unemployed,0
+53,61846,High School,Salaried,0
+21,95932,Graduate,Self-Employed,1
+38,37482,High School,Salaried,0
+52,43411,Graduate,Self-Employed,0
+31,70975,Graduate,Unemployed,0
+41,80545,Graduate,Salaried,0
+46,98797,Graduate,Salaried,0
+45,72307,Graduate,Salaried,0
+42,23093,Postgraduate,Salaried,0
+47,97258,Graduate,Self-Employed,0
+33,42042,High School,Unemployed,0
+53,72930,Graduate,Salaried,0
+54,64413,Graduate,Salaried,0
+55,113623,Graduate,Salaried,0
+21,117883,Postgraduate,Self-Employed,1
+41,53756,Postgraduate,Salaried,0
+26,73268,High School,Salaried,0
+48,59214,Postgraduate,Self-Employed,0
+37,101871,High School,Self-Employed,0
+25,48602,High School,Salaried,0
+51,73331,High School,Self-Employed,0
+25,68901,Postgraduate,Salaried,0
+58,119986,Graduate,Salaried,1
+23,83416,High School,Unemployed,0
+43,52196,Graduate,Self-Employed,1
+57,25626,Graduate,Salaried,0
+57,27424,High School,Salaried,0
+30,32857,Postgraduate,Salaried,0
+30,39982,Postgraduate,Salaried,0
+39,96961,Graduate,Salaried,0
+37,21980,Postgraduate,Salaried,0
+41,68290,Graduate,Salaried,1
+34,46431,Postgraduate,Self-Employed,0
+29,104976,Graduate,Self-Employed,0
+21,102711,Graduate,Self-Employed,0
+33,46385,High School,Salaried,1
+24,58158,Postgraduate,Unemployed,0
+21,43019,Graduate,Self-Employed,0
+60,38639,High School,Self-Employed,0
+52,105530,High School,Self-Employed,0
+54,119911,Graduate,Unemployed,0
+48,41563,Graduate,Salaried,0
+51,59341,Graduate,Salaried,0
+28,25776,Postgraduate,Self-Employed,0
+59,56444,High School,Self-Employed,0
+46,88916,Graduate,Self-Employed,0
+54,28711,High School,Salaried,0
+23,94318,Postgraduate,Salaried,0
+32,102970,Postgraduate,Salaried,0
+21,105553,Graduate,Unemployed,0
+25,50707,Graduate,Salaried,0
+50,59110,Graduate,Salaried,1
+50,81788,Graduate,Salaried,1
+37,102879,Postgraduate,Salaried,1
+43,58827,Graduate,Unemployed,0
+35,25655,Graduate,Self-Employed,0
+57,64859,Graduate,Self-Employed,0
+41,73625,Postgraduate,Salaried,1
+34,72098,Graduate,Self-Employed,0
+22,35251,High School,Salaried,0
+31,20526,Graduate,Self-Employed,0
+59,88760,Postgraduate,Salaried,1
+58,67837,High School,Salaried,0
+54,31536,High School,Self-Employed,0
+58,48541,High School,Unemployed,0
+54,99083,Graduate,Salaried,1
+38,71027,Graduate,Self-Employed,1
+50,54531,Graduate,Salaried,0
+35,28712,Graduate,Salaried,0
+47,85455,Graduate,Salaried,0
+54,94744,Graduate,Salaried,1
+58,25109,Postgraduate,Salaried,0
+53,69268,Graduate,Salaried,0
+44,74615,Postgraduate,Salaried,0
+35,102503,Graduate,Unemployed,0
+50,49759,High School,Salaried,0
+37,105708,Graduate,Self-Employed,0
+25,80112,Graduate,Salaried,0
+49,46589,Graduate,Self-Employed,0
+24,50015,High School,Salaried,1
+30,49009,High School,Salaried,0
+37,103309,Postgraduate,Salaried,1
+30,82046,High School,Salaried,0
+37,46143,Postgraduate,Salaried,1
+40,26154,High School,Self-Employed,0
+44,41804,Graduate,Unemployed,0
+25,61688,Graduate,Self-Employed,0
+54,84288,Graduate,Self-Employed,0
+26,71195,Graduate,Salaried,0
+22,40581,High School,Salaried,0
+33,72648,High School,Salaried,0
+31,50087,Graduate,Salaried,0
+43,69930,Graduate,Salaried,0
+36,52981,Postgraduate,Salaried,0
+51,89298,Postgraduate,Salaried,1
+31,66167,Graduate,Salaried,0
+36,95304,Graduate,Self-Employed,0
+28,63408,Graduate,Self-Employed,0
+24,59499,High School,Salaried,0
+60,72269,Postgraduate,Unemployed,1
+24,58559,Graduate,Unemployed,0
+45,94319,Graduate,Salaried,1
+23,115317,High School,Salaried,0
+52,116347,Graduate,Salaried,1
+23,68787,Graduate,Unemployed,0
+47,55488,Postgraduate,Unemployed,0
+49,94441,Graduate,Salaried,0
+52,94663,Graduate,Salaried,1
+39,42431,Postgraduate,Salaried,1
+41,81681,High School,Salaried,0
+25,83483,Graduate,Salaried,0
+38,69153,High School,Unemployed,0
+48,26368,Graduate,Self-Employed,0
+42,47424,Postgraduate,Self-Employed,0
+41,65004,High School,Unemployed,0
+26,103869,Postgraduate,Self-Employed,0
+21,108652,High School,Salaried,0
+25,76985,Postgraduate,Self-Employed,0
+32,70069,Graduate,Salaried,0
+46,72326,Postgraduate,Self-Employed,0
+54,101061,High School,Salaried,0
+34,43398,Postgraduate,Self-Employed,0
+46,118393,Graduate,Salaried,0
+47,70861,Graduate,Salaried,1
+29,95897,Postgraduate,Salaried,0
+46,101905,High School,Salaried,0
+42,88577,Postgraduate,Self-Employed,1
+50,85641,High School,Self-Employed,0
+37,29078,Graduate,Salaried,0
+46,45003,Graduate,Salaried,0
+56,82768,High School,Salaried,1
+21,71047,High School,Salaried,0
+28,91626,High School,Salaried,0
+55,77660,Graduate,Unemployed,0
+35,69786,Graduate,Salaried,0
+42,21925,Graduate,Salaried,0
+34,103976,High School,Salaried,0
+46,46015,High School,Salaried,0
+48,53320,Graduate,Salaried,0
+43,84881,High School,Self-Employed,0
+34,110827,Postgraduate,Salaried,1
+44,46289,Postgraduate,Salaried,1
+22,23389,Graduate,Salaried,0
+46,45683,Graduate,Salaried,0
+34,33629,Postgraduate,Salaried,0
+27,81550,High School,Unemployed,0
+23,44826,High School,Self-Employed,0
+43,46630,High School,Salaried,0
+38,118762,Graduate,Salaried,1
+58,66163,High School,Salaried,0
+55,118511,Graduate,Salaried,0
+35,86435,Postgraduate,Self-Employed,0
+45,31653,Postgraduate,Self-Employed,0
+57,47961,Graduate,Salaried,1
+48,101941,High School,Salaried,0
+30,94137,Postgraduate,Salaried,0
+59,53662,Graduate,Unemployed,0
+37,118818,High School,Self-Employed,1
+59,76446,High School,Salaried,0
+42,41288,Postgraduate,Salaried,0
+46,115081,Graduate,Self-Employed,0
+45,56877,Postgraduate,Salaried,0
+37,35313,Postgraduate,Salaried,0
+33,100885,Graduate,Salaried,0
+40,92715,Graduate,Self-Employed,1
+45,30326,Graduate,Salaried,0
+24,21560,Graduate,Salaried,0
+30,99148,Graduate,Unemployed,0
+23,103186,Graduate,Salaried,0
+38,46745,Graduate,Salaried,1
+56,51890,Postgraduate,Salaried,0
+42,40022,Graduate,Salaried,0
+54,72579,Graduate,Self-Employed,0
+28,90316,Graduate,Salaried,0
+60,103847,Graduate,Salaried,0
+39,48380,Graduate,Salaried,0
+57,22356,High School,Self-Employed,0
+26,90326,Graduate,Self-Employed,1
+46,112447,High School,Salaried,0
+54,109899,Graduate,Salaried,0
+26,40049,Graduate,Self-Employed,0
+57,95717,Graduate,Salaried,0
+53,36082,Postgraduate,Self-Employed,0
+42,20661,Graduate,Self-Employed,0
+41,57412,Graduate,Self-Employed,0
+26,22920,Graduate,Salaried,0
+26,111194,Graduate,Salaried,0
+24,80315,High School,Self-Employed,0
+50,99561,High School,Salaried,0
+31,28946,Graduate,Salaried,0
+50,114242,Graduate,Unemployed,0
+51,65500,High School,Unemployed,0
+44,36309,High School,Salaried,0
+29,75230,High School,Salaried,0
+23,118656,Postgraduate,Salaried,1
+51,50027,Graduate,Self-Employed,0
+60,92541,Graduate,Unemployed,0
+57,79321,High School,Salaried,1
+56,20956,Graduate,Salaried,0
+44,94131,High School,Unemployed,0
+51,67908,High School,Salaried,0
+26,98339,Graduate,Salaried,1
+22,45963,High School,Unemployed,0
+40,59443,High School,Salaried,0
+48,119259,High School,Self-Employed,0
+31,59063,High School,Salaried,0
+24,100818,High School,Salaried,0
+35,24703,Graduate,Self-Employed,0
+26,85128,Postgraduate,Salaried,0
+50,92099,Graduate,Unemployed,1
+58,45849,Graduate,Salaried,0
+22,51860,High School,Salaried,0
+35,51585,Postgraduate,Salaried,1
+31,42015,Graduate,Salaried,0
+28,97539,High School,Salaried,0
+46,63585,Graduate,Salaried,0
+25,46958,High School,Salaried,0
+26,46017,Graduate,Salaried,0
+46,96707,Graduate,Self-Employed,0
+24,65350,Postgraduate,Self-Employed,1
+39,32201,Graduate,Self-Employed,0
+40,49426,Graduate,Salaried,1
+53,37778,Postgraduate,Salaried,1
+40,65241,High School,Self-Employed,0
+32,62229,High School,Salaried,0
+21,106652,Graduate,Salaried,0
+46,68364,Graduate,Self-Employed,0
+34,118833,Graduate,Self-Employed,0
+58,104878,Postgraduate,Salaried,1
+57,77056,Graduate,Salaried,1
+31,47490,Graduate,Self-Employed,0
+56,39975,Graduate,Salaried,0
+33,46723,Postgraduate,Self-Employed,0
+23,43279,Postgraduate,Self-Employed,1
+53,98301,Postgraduate,Self-Employed,0
+26,31561,High School,Salaried,1
+30,86061,Graduate,Salaried,0
+25,108397,High School,Self-Employed,0
+43,69153,High School,Self-Employed,0
+30,53142,High School,Self-Employed,0
+22,46916,Graduate,Salaried,0
+33,84324,Graduate,Salaried,0
+60,64965,High School,Unemployed,0
+22,24648,Graduate,Self-Employed,0
+40,55133,Graduate,Unemployed,0
+21,70677,Graduate,Self-Employed,0
+57,116059,High School,Salaried,0
+29,114588,Graduate,Self-Employed,0
+37,119950,Graduate,Unemployed,0
+29,118317,High School,Salaried,0
+31,90135,High School,Self-Employed,0
+35,55046,Graduate,Salaried,0
+44,67064,Postgraduate,Salaried,0
+58,89350,Graduate,Self-Employed,0
+55,65893,Graduate,Salaried,1
+50,81272,Graduate,Salaried,0
+51,112152,Graduate,Salaried,0
+25,87649,High School,Salaried,0
+34,84674,Graduate,Salaried,1
+31,33760,Postgraduate,Salaried,0
+29,41927,Graduate,Unemployed,0
+54,106475,Postgraduate,Salaried,0
+32,81367,Graduate,Salaried,0
+55,117955,High School,Salaried,1
+55,32588,Postgraduate,Self-Employed,0
+21,72233,High School,Salaried,0
+60,64738,Graduate,Self-Employed,0
+42,53397,High School,Self-Employed,0
+49,102189,High School,Self-Employed,0
+28,96367,Graduate,Salaried,0
+31,91260,High School,Self-Employed,0
+57,96619,Graduate,Salaried,0
+34,39816,Graduate,Unemployed,0
+50,62240,High School,Self-Employed,0
+55,26276,High School,Salaried,0
+41,99530,Graduate,Salaried,0
+57,43499,Graduate,Salaried,0
+25,108576,Graduate,Self-Employed,0
+39,102495,Graduate,Salaried,0
+34,91635,Postgraduate,Salaried,0
+46,105112,Graduate,Salaried,0
+24,55946,Graduate,Self-Employed,0
+45,75204,Graduate,Self-Employed,0
+45,71886,High School,Self-Employed,0
+38,91652,Graduate,Self-Employed,0
+60,35563,Graduate,Salaried,1
+28,112324,Graduate,Salaried,0
+59,112464,Graduate,Self-Employed,1
+60,29847,Postgraduate,Salaried,0
+34,46155,Postgraduate,Salaried,0
+52,99671,Postgraduate,Salaried,1
+58,103310,Graduate,Salaried,0
+53,87278,Graduate,Salaried,1
+43,38309,Graduate,Unemployed,0
+35,20619,Graduate,Salaried,1
+53,103194,Graduate,Salaried,1
+45,70108,Graduate,Salaried,0
+37,54707,Graduate,Self-Employed,0
+53,40337,Graduate,Salaried,0
+22,101537,High School,Unemployed,0
+34,86504,Graduate,Unemployed,0
+60,67614,High School,Salaried,0
+60,111428,Postgraduate,Unemployed,1
+59,111155,Graduate,Unemployed,1
+26,20281,High School,Self-Employed,0
+26,47420,High School,Self-Employed,0
+23,100896,Graduate,Salaried,0
+27,59030,Graduate,Salaried,0
+28,21058,Graduate,Salaried,0
+35,106213,High School,Salaried,0
+49,96260,Graduate,Unemployed,0
+53,48404,Graduate,Salaried,0
+50,49856,Graduate,Self-Employed,1
+59,29200,Graduate,Self-Employed,0
+47,84178,Graduate,Unemployed,1
+56,53997,High School,Unemployed,0
+49,45611,Postgraduate,Salaried,0
+58,61235,Graduate,Salaried,0
+53,55057,Graduate,Salaried,0
+57,21239,High School,Salaried,0
+47,85661,Graduate,Salaried,1
+53,65272,High School,Salaried,0
+24,109393,Graduate,Self-Employed,0
+42,81212,Postgraduate,Salaried,0
+22,35398,Graduate,Salaried,0
+30,76503,High School,Self-Employed,0
+25,26638,High School,Salaried,0
+30,26570,Graduate,Salaried,0
+53,88785,High School,Self-Employed,0
+58,29110,High School,Self-Employed,1
+33,99141,Graduate,Self-Employed,0
+51,32115,Graduate,Salaried,0
+56,59062,High School,Self-Employed,0
+44,42911,Postgraduate,Self-Employed,0
+35,52556,High School,Salaried,0
+49,98131,Postgraduate,Self-Employed,0
+28,21969,Graduate,Unemployed,0
+25,63753,Postgraduate,Salaried,0
+49,102811,Graduate,Salaried,1
+24,24470,Postgraduate,Unemployed,0
+32,30225,Postgraduate,Self-Employed,0
+22,43196,High School,Salaried,0
+47,33669,Postgraduate,Self-Employed,0
+51,57380,Graduate,Salaried,0
+56,68320,Graduate,Salaried,0
+56,67414,Graduate,Salaried,1
+46,35577,Graduate,Unemployed,1
+47,108009,High School,Unemployed,0
+25,75409,Graduate,Salaried,1
+40,48625,Graduate,Salaried,0
+31,101040,Graduate,Salaried,0
+30,44089,Postgraduate,Unemployed,0
+60,56487,Graduate,Unemployed,0
+58,85838,Graduate,Self-Employed,1
+26,116999,High School,Self-Employed,0
+28,114795,High School,Self-Employed,0
+43,70138,High School,Salaried,0
+46,62823,Graduate,Salaried,0
+32,57208,High School,Salaried,0
+46,74061,Postgraduate,Self-Employed,0
+33,50659,Graduate,Self-Employed,0
+60,51890,Graduate,Salaried,1
+38,99134,Graduate,Unemployed,0
+45,67055,High School,Salaried,0
+53,39508,Graduate,Salaried,0
+60,62287,Graduate,Self-Employed,0
+32,98916,Graduate,Self-Employed,0
+56,46984,Graduate,Self-Employed,0
+24,28125,Postgraduate,Salaried,0
+25,56059,Postgraduate,Salaried,0
+57,89569,Graduate,Self-Employed,1
+28,37087,Graduate,Salaried,0
+48,25704,Graduate,Salaried,0
+51,80576,High School,Self-Employed,0
+29,93384,Graduate,Salaried,0
+49,107128,High School,Self-Employed,0
