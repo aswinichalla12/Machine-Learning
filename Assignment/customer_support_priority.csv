@@ -1,0 +1,1001 @@
+Ticket_ID,Customer_Age,Customer_Type,Product,Channel,Issue_Type,Tenure_Months,Previous_Tickets,First_Response_Hours,Customer_Satisfaction,Ticket_Text,Priority
+TKT0001,24,New,Mobile App,Phone,Payment,86,11,6.0,5,Customer reports payment issue with mobile app; repeated failure while using the service.,High
+TKT0002,56,New,Mobile App,Email,Payment,3,8,3.7,2,Support request: payment on mobile app. Customer describes it as confusing.,Medium
+TKT0003,62,Premium,Internet,Phone,Login,54,5,3.5,3,User contacted support through phone about login; says the problem is delayed.,Medium
+TKT0004,40,New,Payment Gateway,Email,Login,77,4,3.5,1,Customer needs help because information; issue category is login for payment gateway.,Low
+TKT0005,41,Regular,Internet,Email,Account,73,3,11.6,1,Customer reports account issue with internet; confusing while using the service.,Medium
+TKT0006,35,Premium,Payment Gateway,Email,Login,58,10,7.2,3,User contacted support through email about login; says the problem is error.,High
+TKT0007,22,Regular,Laptop,Phone,Account,77,10,2.8,2,Support request: account on laptop. Customer describes it as minor issue.,Medium
+TKT0008,53,Regular,Laptop,Web,Account,28,10,6.2,3,Customer reports account issue with laptop; repeated failure while using the service.,High
+TKT0009,54,Regular,Mobile App,Phone,Login,112,11,5.0,3,User contacted support through phone about login; says the problem is guidance.,Low
+TKT0010,65,New,Internet,Web,Payment,71,8,0.5,3,Support request: payment on internet. Customer describes it as failed.,High
+TKT0011,49,Regular,Smart TV,Web,Payment,11,12,1.7,1,Customer reports payment issue with smart tv; confusing while using the service.,Medium
+TKT0012,56,Regular,Laptop,Web,Hardware,59,8,5.3,3,Support request: hardware on laptop. Customer describes it as how to.,Low
+TKT0013,67,Regular,Mobile App,Email,Billing,82,5,10.9,1,There is a complete outage problem affecting the customer's mobile app related to billing.,Critical
+TKT0014,50,Premium,Internet,Email,Account,97,2,3.5,5,Customer reports account issue with internet; not working properly while using the service.,Medium
+TKT0015,67,New,Payment Gateway,Chat,Payment,118,8,2.6,1,Support request: payment on payment gateway. Customer describes it as security breach.,Critical
+TKT0016,21,Premium,Mobile App,Email,Network,30,9,4.5,1,Customer reports network issue with mobile app; delayed while using the service.,Medium
+TKT0017,28,New,Mobile App,Chat,Hardware,33,8,2.5,5,Customer needs help because blocked; issue category is hardware for mobile app.,High
+TKT0018,59,Regular,Smart TV,Chat,Hardware,47,7,3.3,5,Customer needs help because cannot access critical service; issue category is hardware for smart tv.,Critical
+TKT0019,32,Regular,Laptop,Email,Billing,75,3,4.1,1,Customer reports billing issue with laptop; feature request while using the service.,Low
+TKT0020,22,New,Mobile App,Chat,Login,65,3,1.6,3,Customer needs help because urgent; issue category is login for mobile app.,High
+TKT0021,30,New,Laptop,Web,Hardware,12,1,7.4,4,There is a how to problem affecting the customer's laptop related to hardware.,Low
+TKT0022,21,Regular,Internet,Email,Account,51,11,1.3,3,Customer reports account issue with internet; slow while using the service.,Medium
+TKT0023,47,New,Laptop,Web,Payment,31,1,1.2,4,Support request: payment on laptop. Customer describes it as information.,Low
+TKT0024,44,Premium,Printer,Email,Payment,62,7,4.8,2,Customer needs help because guidance; issue category is payment for printer.,Low
+TKT0025,68,New,Laptop,Web,Hardware,100,7,7.0,3,Customer needs help because complete outage; issue category is hardware for laptop.,Critical
+TKT0026,21,New,Printer,Web,Network,74,11,4.7,5,Customer reports network issue with printer; failed while using the service.,High
+TKT0027,28,Regular,Mobile App,Email,Billing,7,8,3.8,1,User contacted support through email about billing; says the problem is blocked.,High
+TKT0028,55,Regular,Mobile App,Chat,Billing,76,0,3.3,5,Customer reports billing issue with mobile app; guidance while using the service.,Low
+TKT0029,63,Premium,Smart TV,Phone,Payment,40,3,2.8,3,Customer needs help because minor issue; issue category is payment for smart tv.,Medium
+TKT0030,47,Regular,Printer,Phone,Login,79,9,8.6,1,Customer reports login issue with printer; question while using the service.,Low
+TKT0031,33,New,Smart TV,Phone,Network,47,4,5.3,2,Customer needs help because slow; issue category is network for smart tv.,Medium
+TKT0032,18,Regular,Printer,Phone,Account,85,8,3.0,3,Customer reports account issue with printer; blocked while using the service.,High
+TKT0033,53,New,Laptop,Phone,Login,19,4,2.3,3,Support request: login on laptop. Customer describes it as cannot access critical service.,Critical
+TKT0034,49,Regular,Payment Gateway,Chat,Network,32,0,6.5,1,Customer needs help because feature request; issue category is network for payment gateway.,Low
+TKT0035,34,Regular,Mobile App,Email,Payment,20,11,8.5,4,Support request: payment on mobile app. Customer describes it as repeated failure.,High
+TKT0036,52,New,Smart TV,Email,Account,4,5,8.0,5,Support request: account on smart tv. Customer describes it as failed.,High
+TKT0037,31,Regular,Laptop,Email,Login,87,3,2.0,1,There is a information problem affecting the customer's laptop related to login.,Low
+TKT0038,69,Premium,Internet,Chat,Payment,103,2,3.2,4,Customer reports payment issue with internet; failed while using the service.,High
+TKT0039,35,Premium,Payment Gateway,Web,Account,20,12,2.8,1,Customer needs help because guidance; issue category is account for payment gateway.,Low
+TKT0040,37,New,Internet,Chat,Hardware,105,12,3.6,2,User contacted support through chat about hardware; says the problem is complete outage.,Critical
+TKT0041,40,Regular,Laptop,Web,Login,82,8,7.4,4,Support request: login on laptop. Customer describes it as information.,Low
+TKT0042,55,Premium,Mobile App,Email,Network,33,0,10.3,1,Support request: network on mobile app. Customer describes it as delayed.,Medium
+TKT0043,42,Regular,Printer,Phone,Billing,115,9,5.4,2,There is a slow problem affecting the customer's printer related to billing.,Medium
+TKT0044,64,Regular,Internet,Email,Billing,120,11,2.4,2,There is a general help problem affecting the customer's internet related to billing.,Low
+TKT0045,64,Regular,Printer,Phone,Account,115,4,4.1,5,There is a slow problem affecting the customer's printer related to account.,Medium
+TKT0046,30,Regular,Payment Gateway,Web,Billing,53,10,11.5,4,User contacted support through web about billing; says the problem is failed.,High
+TKT0047,36,Regular,Payment Gateway,Web,Login,26,6,4.5,5,Support request: login on payment gateway. Customer describes it as urgent.,High
+TKT0048,48,Regular,Internet,Web,Payment,101,12,3.3,2,Customer reports payment issue with internet; blocked while using the service.,High
+TKT0049,37,New,Printer,Phone,Payment,28,12,3.5,2,User contacted support through phone about payment; says the problem is minor issue.,Medium
+TKT0050,44,Regular,Laptop,Web,Login,113,10,5.4,5,User contacted support through web about login; says the problem is how to.,Low
+TKT0051,62,Regular,Internet,Web,Payment,0,12,2.1,1,Customer needs help because repeated failure; issue category is payment for internet.,High
+TKT0052,47,New,Printer,Web,Payment,17,12,2.7,4,Support request: payment on printer. Customer describes it as question.,Low
+TKT0053,70,Premium,Smart TV,Phone,Hardware,92,8,7.9,4,Support request: hardware on smart tv. Customer describes it as security breach.,Critical
+TKT0054,35,Regular,Laptop,Web,Payment,98,12,5.3,5,Customer needs help because minor issue; issue category is payment for laptop.,Medium
+TKT0055,35,New,Payment Gateway,Web,Network,42,5,4.5,5,Customer reports network issue with payment gateway; failed while using the service.,High
+TKT0056,22,Regular,Laptop,Web,Account,53,6,8.1,3,Support request: account on laptop. Customer describes it as guidance.,Low
+TKT0057,62,Premium,Mobile App,Chat,Hardware,2,12,2.3,5,Customer needs help because confusing; issue category is hardware for mobile app.,Medium
+TKT0058,65,Regular,Payment Gateway,Phone,Hardware,94,8,3.2,5,User contacted support through phone about hardware; says the problem is confusing.,Medium
+TKT0059,60,Regular,Payment Gateway,Web,Hardware,86,12,5.2,4,User contacted support through web about hardware; says the problem is not working properly.,Medium
+TKT0060,60,Premium,Laptop,Email,Billing,3,1,5.1,4,User contacted support through email about billing; says the problem is blocked.,High
+TKT0061,47,Regular,Laptop,Email,Network,41,5,1.1,4,There is a money deducted twice problem affecting the customer's laptop related to network.,Critical
+TKT0062,65,Premium,Internet,Phone,Hardware,69,0,3.0,3,User contacted support through phone about hardware; says the problem is unable to use.,High
+TKT0063,19,Regular,Printer,Email,Payment,79,2,3.7,2,User contacted support through email about payment; says the problem is failed.,High
+TKT0064,28,Regular,Mobile App,Chat,Network,77,9,5.6,1,User contacted support through chat about network; says the problem is not working properly.,Medium
+TKT0065,42,Premium,Mobile App,Email,Billing,50,11,5.1,2,Customer reports billing issue with mobile app; cannot access critical service while using the service.,Critical
+TKT0066,56,New,Printer,Chat,Network,103,1,3.9,5,Customer reports network issue with printer; minor issue while using the service.,Medium
+TKT0067,18,New,Internet,Phone,Account,108,6,0.5,4,Customer reports account issue with internet; not working properly while using the service.,Medium
+TKT0068,64,Regular,Payment Gateway,Web,Hardware,66,10,4.1,3,Support request: hardware on payment gateway. Customer describes it as delayed.,Medium
+TKT0069,35,Regular,Smart TV,Web,Account,41,3,4.4,1,There is a blocked problem affecting the customer's smart tv related to account.,High
+TKT0070,39,Regular,Laptop,Web,Account,3,7,18.2,3,User contacted support through web about account; says the problem is data loss.,Critical
+TKT0071,35,Regular,Payment Gateway,Phone,Billing,71,0,3.6,5,User contacted support through phone about billing; says the problem is minor issue.,Medium
+TKT0072,48,Regular,Printer,Web,Payment,82,11,5.2,4,Customer needs help because general help; issue category is payment for printer.,Low
+TKT0073,37,New,Mobile App,Phone,Account,84,9,9.1,3,Customer needs help because failed; issue category is account for mobile app.,High
+TKT0074,40,Premium,Payment Gateway,Web,Billing,89,7,7.1,3,There is a not working properly problem affecting the customer's payment gateway related to billing.,Medium
+TKT0075,66,Regular,Mobile App,Chat,Account,88,2,10.5,2,User contacted support through chat about account; says the problem is feature request.,Low
+TKT0076,32,Premium,Payment Gateway,Phone,Payment,46,2,1.1,3,Customer reports payment issue with payment gateway; urgent while using the service.,High
+TKT0077,36,New,Laptop,Phone,Login,89,2,1.7,4,Customer reports login issue with laptop; blocked while using the service.,High
+TKT0078,29,Regular,Smart TV,Phone,Hardware,6,4,2.6,4,Customer reports hardware issue with smart tv; complete outage while using the service.,Critical
+TKT0079,21,New,Internet,Web,Account,19,2,0.9,5,There is a repeated failure problem affecting the customer's internet related to account.,High
+TKT0080,56,Regular,Laptop,Email,Hardware,101,9,4.4,2,Support request: hardware on laptop. Customer describes it as feature request.,Low
+TKT0081,54,Premium,Internet,Phone,Hardware,79,0,1.8,5,Customer reports hardware issue with internet; not working properly while using the service.,Medium
+TKT0082,33,Regular,Laptop,Chat,Login,22,8,11.4,1,User contacted support through chat about login; says the problem is money deducted twice.,Critical
+TKT0083,63,Regular,Internet,Web,Payment,36,11,2.1,4,Customer reports payment issue with internet; information while using the service.,Low
+TKT0084,59,Regular,Payment Gateway,Chat,Billing,19,4,3.2,2,Customer reports billing issue with payment gateway; failed while using the service.,High
+TKT0085,37,Regular,Payment Gateway,Phone,Hardware,89,6,7.4,3,Support request: hardware on payment gateway. Customer describes it as general help.,Low
+TKT0086,38,Regular,Internet,Email,Hardware,77,4,1.3,1,Customer reports hardware issue with internet; minor issue while using the service.,Medium
+TKT0087,54,Premium,Printer,Email,Account,5,12,0.8,2,Customer needs help because information; issue category is account for printer.,Low
+TKT0088,58,New,Internet,Phone,Billing,104,7,4.8,1,Customer needs help because intermittent; issue category is billing for internet.,Medium
+TKT0089,44,Regular,Payment Gateway,Phone,Payment,88,7,5.1,3,Customer needs help because not working properly; issue category is payment for payment gateway.,Medium
+TKT0090,38,Regular,Smart TV,Email,Network,14,12,7.2,4,Support request: network on smart tv. Customer describes it as urgent.,High
+TKT0091,41,Regular,Mobile App,Web,Payment,79,12,6.1,4,Customer needs help because blocked; issue category is payment for mobile app.,High
+TKT0092,62,Regular,Laptop,Phone,Network,62,1,5.2,1,Support request: network on laptop. Customer describes it as error.,High
+TKT0093,44,Regular,Printer,Chat,Login,11,3,2.3,1,Customer needs help because blocked; issue category is login for printer.,High
+TKT0094,50,Regular,Printer,Chat,Account,90,4,5.0,4,Customer needs help because complete outage; issue category is account for printer.,Critical
+TKT0095,56,Regular,Laptop,Web,Hardware,65,11,5.2,2,Customer reports hardware issue with laptop; money deducted twice while using the service.,Critical
+TKT0096,70,Premium,Internet,Phone,Billing,0,4,2.3,3,Support request: billing on internet. Customer describes it as information.,Low
+TKT0097,48,Premium,Printer,Web,Hardware,44,5,13.6,5,Support request: hardware on printer. Customer describes it as confusing.,Medium
+TKT0098,42,Premium,Payment Gateway,Chat,Payment,29,12,5.9,4,Customer reports payment issue with payment gateway; confusing while using the service.,Medium
+TKT0099,27,Regular,Internet,Web,Account,63,0,1.7,2,Support request: account on internet. Customer describes it as minor issue.,Medium
+TKT0100,51,Premium,Payment Gateway,Email,Hardware,116,7,7.3,1,User contacted support through email about hardware; says the problem is account hacked.,Critical
+TKT0101,57,New,Printer,Chat,Network,88,6,8.1,1,There is a not working properly problem affecting the customer's printer related to network.,Medium
+TKT0102,66,Premium,Smart TV,Web,Account,62,8,5.6,1,Support request: account on smart tv. Customer describes it as cannot access critical service.,Critical
+TKT0103,45,Premium,Printer,Phone,Account,12,12,3.4,1,Customer needs help because question; issue category is account for printer.,Low
+TKT0104,40,New,Payment Gateway,Email,Login,47,6,2.2,2,User contacted support through email about login; says the problem is information.,Low
+TKT0105,42,New,Smart TV,Chat,Login,79,10,3.9,2,Customer needs help because confusing; issue category is login for smart tv.,Medium
+TKT0106,34,Regular,Laptop,Chat,Network,85,0,5.4,4,There is a data loss problem affecting the customer's laptop related to network.,Critical
+TKT0107,37,Regular,Laptop,Email,Network,81,6,4.2,3,Customer needs help because blocked; issue category is network for laptop.,High
+TKT0108,42,Premium,Laptop,Web,Login,73,5,10.8,5,There is a failed problem affecting the customer's laptop related to login.,High
+TKT0109,35,Premium,Payment Gateway,Email,Account,1,9,6.5,1,Support request: account on payment gateway. Customer describes it as data loss.,Critical
+TKT0110,58,Regular,Payment Gateway,Chat,Network,24,9,2.0,3,User contacted support through chat about network; says the problem is failed.,High
+TKT0111,55,Regular,Printer,Email,Hardware,46,11,1.6,2,Customer reports hardware issue with printer; unable to use while using the service.,High
+TKT0112,41,New,Payment Gateway,Web,Payment,67,8,5.9,3,User contacted support through web about payment; says the problem is security breach.,Critical
+TKT0113,47,Regular,Internet,Phone,Network,9,2,3.5,2,Customer needs help because question; issue category is network for internet.,Low
+TKT0114,34,New,Smart TV,Phone,Hardware,68,1,6.9,4,There is a account hacked problem affecting the customer's smart tv related to hardware.,Critical
+TKT0115,24,Regular,Printer,Phone,Account,86,3,5.9,4,Customer reports account issue with printer; urgent while using the service.,High
+TKT0116,22,Premium,Smart TV,Phone,Payment,81,7,3.9,3,Customer needs help because repeated failure; issue category is payment for smart tv.,High
+TKT0117,24,Regular,Mobile App,Email,Hardware,30,8,2.0,2,Customer needs help because question; issue category is hardware for mobile app.,Low
+TKT0118,44,Regular,Printer,Web,Account,83,1,0.9,4,Support request: account on printer. Customer describes it as delayed.,Medium
+TKT0119,46,Regular,Payment Gateway,Email,Payment,30,5,4.9,1,There is a intermittent problem affecting the customer's payment gateway related to payment.,Medium
+TKT0120,25,New,Printer,Phone,Network,108,7,1.3,1,User contacted support through phone about network; says the problem is delayed.,Medium
+TKT0121,26,New,Smart TV,Email,Network,100,9,1.9,2,Customer reports network issue with smart tv; failed while using the service.,High
+TKT0122,67,Regular,Smart TV,Chat,Payment,18,12,4.7,5,Customer reports payment issue with smart tv; urgent while using the service.,High
+TKT0123,60,Regular,Laptop,Chat,Payment,110,0,4.4,2,Customer reports payment issue with laptop; question while using the service.,Low
+TKT0124,26,New,Laptop,Phone,Network,94,6,1.5,5,Customer reports network issue with laptop; slow while using the service.,Medium
+TKT0125,24,Regular,Internet,Web,Billing,57,8,8.7,2,Support request: billing on internet. Customer describes it as blocked.,High
+TKT0126,48,Regular,Printer,Phone,Login,108,6,8.6,4,Customer reports login issue with printer; question while using the service.,Low
+TKT0127,27,Premium,Internet,Email,Network,8,2,6.1,3,Support request: network on internet. Customer describes it as confusing.,Medium
+TKT0128,36,Regular,Smart TV,Phone,Billing,58,8,6.1,5,Customer needs help because blocked; issue category is billing for smart tv.,High
+TKT0129,64,Premium,Printer,Email,Account,110,3,6.1,4,Customer needs help because feature request; issue category is account for printer.,Low
+TKT0130,64,Premium,Internet,Phone,Hardware,12,5,8.1,4,There is a data loss problem affecting the customer's internet related to hardware.,Critical
+TKT0131,23,Regular,Payment Gateway,Chat,Hardware,106,1,6.6,1,Customer needs help because unable to use; issue category is hardware for payment gateway.,High
+TKT0132,55,Premium,Printer,Phone,Billing,71,8,2.1,3,Customer reports billing issue with printer; question while using the service.,Low
+TKT0133,36,Premium,Printer,Web,Account,76,4,3.4,3,Customer reports account issue with printer; slow while using the service.,Medium
+TKT0134,40,Regular,Laptop,Chat,Payment,108,8,17.0,3,Customer reports payment issue with laptop; slow while using the service.,Medium
+TKT0135,57,Premium,Smart TV,Chat,Billing,86,10,0.6,5,Customer reports billing issue with smart tv; blocked while using the service.,High
+TKT0136,66,New,Printer,Phone,Network,39,5,2.8,3,Customer reports network issue with printer; repeated failure while using the service.,High
+TKT0137,19,New,Laptop,Web,Account,11,11,8.8,5,User contacted support through web about account; says the problem is general help.,Low
+TKT0138,38,New,Internet,Phone,Network,99,9,2.3,5,Customer reports network issue with internet; minor issue while using the service.,Medium
+TKT0139,23,Regular,Laptop,Chat,Login,34,7,6.8,4,Customer needs help because cannot access critical service; issue category is login for laptop.,Critical
+TKT0140,40,New,Internet,Phone,Billing,55,1,4.3,3,Support request: billing on internet. Customer describes it as unable to use.,High
+TKT0141,21,New,Printer,Phone,Hardware,0,3,2.4,3,User contacted support through phone about hardware; says the problem is confusing.,Medium
+TKT0142,65,Regular,Payment Gateway,Phone,Login,55,2,0.5,2,Customer needs help because error; issue category is login for payment gateway.,High
+TKT0143,45,New,Laptop,Phone,Account,2,7,4.8,1,There is a slow problem affecting the customer's laptop related to account.,Medium
+TKT0144,25,Regular,Smart TV,Web,Hardware,51,0,2.1,3,User contacted support through web about hardware; says the problem is not working properly.,Medium
+TKT0145,45,Premium,Smart TV,Web,Network,108,1,3.8,2,Customer needs help because unable to use; issue category is network for smart tv.,High
+TKT0146,39,Regular,Smart TV,Email,Network,28,5,6.0,2,Customer reports network issue with smart tv; minor issue while using the service.,Medium
+TKT0147,64,Premium,Mobile App,Chat,Network,104,10,7.6,2,User contacted support through chat about network; says the problem is not working properly.,Medium
+TKT0148,22,New,Payment Gateway,Chat,Payment,22,12,2.8,4,Customer needs help because general help; issue category is payment for payment gateway.,Low
+TKT0149,58,Regular,Smart TV,Web,Billing,79,5,2.4,3,User contacted support through web about billing; says the problem is repeated failure.,High
+TKT0150,21,Regular,Internet,Web,Network,45,8,1.3,1,There is a confusing problem affecting the customer's internet related to network.,Medium
+TKT0151,59,Regular,Mobile App,Email,Network,110,1,7.9,5,Support request: network on mobile app. Customer describes it as slow.,Medium
+TKT0152,30,Regular,Internet,Email,Billing,41,9,15.5,4,Support request: billing on internet. Customer describes it as minor issue.,Medium
+TKT0153,23,New,Mobile App,Web,Network,64,10,8.5,2,Customer reports network issue with mobile app; general help while using the service.,Low
+TKT0154,41,Regular,Internet,Web,Billing,47,4,9.7,4,Customer needs help because guidance; issue category is billing for internet.,Low
+TKT0155,22,Regular,Printer,Email,Account,42,1,2.3,5,Customer needs help because urgent; issue category is account for printer.,High
+TKT0156,27,Regular,Printer,Chat,Billing,117,5,5.8,3,Customer needs help because minor issue; issue category is billing for printer.,Medium
+TKT0157,68,Regular,Printer,Email,Hardware,42,2,7.2,5,Customer reports hardware issue with printer; general help while using the service.,Low
+TKT0158,31,New,Internet,Phone,Network,43,12,1.7,4,User contacted support through phone about network; says the problem is failed.,High
+TKT0159,67,New,Laptop,Chat,Login,69,11,12.0,5,Customer reports login issue with laptop; feature request while using the service.,Low
+TKT0160,29,Regular,Smart TV,Chat,Payment,106,11,1.0,5,User contacted support through chat about payment; says the problem is failed.,High
+TKT0161,46,Regular,Mobile App,Web,Account,78,4,10.8,4,User contacted support through web about account; says the problem is failed.,High
+TKT0162,61,Premium,Payment Gateway,Web,Payment,73,7,1.0,4,There is a not working properly problem affecting the customer's payment gateway related to payment.,Medium
+TKT0163,26,Premium,Smart TV,Web,Payment,111,4,1.7,1,Customer needs help because blocked; issue category is payment for smart tv.,High
+TKT0164,36,Regular,Smart TV,Email,Billing,10,12,5.8,2,There is a account hacked problem affecting the customer's smart tv related to billing.,Critical
+TKT0165,70,Premium,Smart TV,Chat,Login,57,5,4.4,1,Customer needs help because delayed; issue category is login for smart tv.,Medium
+TKT0166,32,New,Smart TV,Phone,Login,3,5,3.0,1,There is a information problem affecting the customer's smart tv related to login.,Low
+TKT0167,26,Regular,Laptop,Email,Hardware,97,11,11.7,4,Customer needs help because repeated failure; issue category is hardware for laptop.,High
+TKT0168,64,Regular,Mobile App,Email,Payment,77,8,1.3,4,Customer reports payment issue with mobile app; blocked while using the service.,High
+TKT0169,58,New,Laptop,Phone,Payment,101,9,3.7,4,Customer reports payment issue with laptop; error while using the service.,High
+TKT0170,63,Regular,Internet,Email,Billing,18,4,6.4,4,Customer reports billing issue with internet; guidance while using the service.,Low
+TKT0171,51,New,Laptop,Web,Account,46,1,5.1,5,Support request: account on laptop. Customer describes it as unable to use.,High
+TKT0172,58,Regular,Smart TV,Email,Hardware,49,5,2.5,3,Customer reports hardware issue with smart tv; slow while using the service.,Medium
+TKT0173,24,New,Mobile App,Phone,Account,98,9,2.5,3,User contacted support through phone about account; says the problem is minor issue.,Medium
+TKT0174,47,Premium,Smart TV,Phone,Payment,89,7,7.6,2,User contacted support through phone about payment; says the problem is general help.,Low
+TKT0175,20,Regular,Internet,Email,Login,40,4,7.8,5,Customer needs help because guidance; issue category is login for internet.,Low
+TKT0176,36,Regular,Smart TV,Web,Account,45,12,5.2,1,There is a money deducted twice problem affecting the customer's smart tv related to account.,Critical
+TKT0177,42,Premium,Payment Gateway,Web,Account,43,2,2.0,4,Customer needs help because how to; issue category is account for payment gateway.,Low
+TKT0178,23,Premium,Smart TV,Phone,Account,55,9,2.6,2,Support request: account on smart tv. Customer describes it as intermittent.,Medium
+TKT0179,46,Regular,Mobile App,Email,Network,77,11,4.1,4,User contacted support through email about network; says the problem is not working properly.,Medium
+TKT0180,45,New,Payment Gateway,Web,Network,35,10,4.6,1,Customer reports network issue with payment gateway; blocked while using the service.,High
+TKT0181,28,Regular,Internet,Phone,Account,3,2,6.2,5,Customer needs help because repeated failure; issue category is account for internet.,High
+TKT0182,42,Regular,Mobile App,Chat,Network,72,0,3.5,5,User contacted support through chat about network; says the problem is information.,Low
+TKT0183,26,Regular,Payment Gateway,Phone,Login,67,5,7.4,4,There is a blocked problem affecting the customer's payment gateway related to login.,High
+TKT0184,51,New,Laptop,Email,Payment,49,8,7.4,1,There is a error problem affecting the customer's laptop related to payment.,High
+TKT0185,62,New,Printer,Web,Billing,117,7,10.0,2,Customer reports billing issue with printer; urgent while using the service.,High
+TKT0186,23,New,Mobile App,Web,Account,103,10,4.2,3,There is a how to problem affecting the customer's mobile app related to account.,Low
+TKT0187,63,Premium,Smart TV,Phone,Payment,118,11,5.3,2,There is a repeated failure problem affecting the customer's smart tv related to payment.,High
+TKT0188,19,Regular,Mobile App,Chat,Payment,46,8,3.8,5,There is a intermittent problem affecting the customer's mobile app related to payment.,Medium
+TKT0189,37,Regular,Smart TV,Chat,Login,50,11,2.0,4,Support request: login on smart tv. Customer describes it as slow.,Medium
+TKT0190,22,New,Internet,Email,Network,57,7,15.2,5,There is a minor issue problem affecting the customer's internet related to network.,Medium
+TKT0191,50,Regular,Smart TV,Chat,Payment,116,0,9.1,1,Support request: payment on smart tv. Customer describes it as how to.,Low
+TKT0192,40,Regular,Laptop,Chat,Account,120,8,7.3,3,Customer reports account issue with laptop; guidance while using the service.,Low
+TKT0193,52,New,Printer,Phone,Network,11,8,4.1,2,Support request: network on printer. Customer describes it as feature request.,Low
+TKT0194,39,Regular,Laptop,Chat,Account,107,9,1.9,1,Customer reports account issue with laptop; security breach while using the service.,Critical
+TKT0195,57,Regular,Printer,Phone,Billing,81,0,8.2,4,Support request: billing on printer. Customer describes it as how to.,Low
+TKT0196,37,New,Payment Gateway,Web,Account,58,1,3.7,1,User contacted support through web about account; says the problem is intermittent.,Medium
+TKT0197,38,New,Internet,Web,Billing,110,11,5.6,3,There is a delayed problem affecting the customer's internet related to billing.,Medium
+TKT0198,33,Regular,Laptop,Phone,Login,59,1,2.6,3,Customer needs help because complete outage; issue category is login for laptop.,Critical
+TKT0199,44,Regular,Mobile App,Email,Hardware,31,2,5.0,3,Support request: hardware on mobile app. Customer describes it as feature request.,Low
+TKT0200,49,Regular,Laptop,Chat,Billing,112,4,2.7,4,Customer reports billing issue with laptop; error while using the service.,High
+TKT0201,40,Premium,Internet,Web,Payment,6,0,2.8,3,Customer needs help because feature request; issue category is payment for internet.,Low
+TKT0202,45,Regular,Printer,Web,Login,17,4,5.0,3,Customer needs help because slow; issue category is login for printer.,Medium
+TKT0203,53,Regular,Internet,Email,Payment,36,1,1.0,4,Support request: payment on internet. Customer describes it as not working properly.,Medium
+TKT0204,57,Premium,Smart TV,Phone,Billing,15,2,1.1,1,Customer needs help because minor issue; issue category is billing for smart tv.,Medium
+TKT0205,50,Regular,Payment Gateway,Phone,Payment,51,8,2.3,1,Customer reports payment issue with payment gateway; confusing while using the service.,Medium
+TKT0206,27,Premium,Printer,Phone,Billing,77,8,3.5,2,There is a how to problem affecting the customer's printer related to billing.,Low
+TKT0207,37,Regular,Payment Gateway,Chat,Billing,75,5,7.6,5,Support request: billing on payment gateway. Customer describes it as cannot access critical service.,Critical
+TKT0208,39,Regular,Printer,Phone,Login,86,1,3.7,4,Support request: login on printer. Customer describes it as not working properly.,Medium
+TKT0209,68,Regular,Printer,Email,Network,99,9,4.1,5,User contacted support through email about network; says the problem is minor issue.,Medium
+TKT0210,57,New,Smart TV,Web,Account,99,6,3.3,2,User contacted support through web about account; says the problem is repeated failure.,High
+TKT0211,44,New,Printer,Email,Hardware,19,6,5.3,2,Customer needs help because information; issue category is hardware for printer.,Low
+TKT0212,21,Premium,Smart TV,Web,Account,90,2,2.0,5,User contacted support through web about account; says the problem is minor issue.,Medium
+TKT0213,47,Regular,Printer,Web,Network,116,8,3.8,3,Support request: network on printer. Customer describes it as delayed.,Medium
+TKT0214,35,Regular,Printer,Phone,Payment,71,4,5.6,2,There is a delayed problem affecting the customer's printer related to payment.,Medium
+TKT0215,48,Regular,Printer,Chat,Hardware,44,8,4.9,3,There is a urgent problem affecting the customer's printer related to hardware.,High
+TKT0216,67,Premium,Printer,Web,Hardware,102,2,4.2,3,Customer reports hardware issue with printer; information while using the service.,Low
+TKT0217,34,Regular,Printer,Email,Hardware,95,7,4.2,2,User contacted support through email about hardware; says the problem is minor issue.,Medium
+TKT0218,55,New,Payment Gateway,Phone,Billing,30,3,6.0,1,Support request: billing on payment gateway. Customer describes it as repeated failure.,High
+TKT0219,48,New,Laptop,Email,Network,12,10,15.7,2,Customer reports network issue with laptop; general help while using the service.,Low
+TKT0220,59,Regular,Laptop,Web,Hardware,25,12,2.1,3,There is a data loss problem affecting the customer's laptop related to hardware.,Critical
+TKT0221,65,Regular,Mobile App,Email,Payment,92,0,16.0,2,Customer needs help because confusing; issue category is payment for mobile app.,Medium
+TKT0222,29,Premium,Laptop,Email,Hardware,119,11,2.1,3,Customer reports hardware issue with laptop; data loss while using the service.,Critical
+TKT0223,47,Premium,Smart TV,Email,Network,82,8,0.4,5,Customer needs help because information; issue category is network for smart tv.,Low
+TKT0224,28,Regular,Laptop,Web,Login,93,7,2.7,3,User contacted support through web about login; says the problem is complete outage.,Critical
+TKT0225,57,Regular,Payment Gateway,Phone,Payment,109,10,5.4,4,Customer needs help because guidance; issue category is payment for payment gateway.,Low
+TKT0226,48,Regular,Mobile App,Web,Payment,41,3,13.6,1,There is a delayed problem affecting the customer's mobile app related to payment.,Medium
+TKT0227,64,Premium,Internet,Phone,Network,73,0,1.9,3,There is a confusing problem affecting the customer's internet related to network.,Medium
+TKT0228,61,Regular,Mobile App,Email,Payment,64,11,6.0,3,Customer reports payment issue with mobile app; error while using the service.,High
+TKT0229,48,Regular,Payment Gateway,Phone,Payment,19,7,1.2,5,There is a failed problem affecting the customer's payment gateway related to payment.,High
+TKT0230,66,Regular,Smart TV,Web,Account,31,10,13.3,5,Customer reports account issue with smart tv; delayed while using the service.,Medium
+TKT0231,21,New,Smart TV,Phone,Billing,106,8,9.3,5,User contacted support through phone about billing; says the problem is slow.,Medium
+TKT0232,25,Regular,Laptop,Chat,Billing,87,3,2.8,5,Customer needs help because intermittent; issue category is billing for laptop.,Medium
+TKT0233,50,Premium,Smart TV,Web,Hardware,53,7,10.2,5,Customer reports hardware issue with smart tv; guidance while using the service.,Low
+TKT0234,70,Regular,Printer,Phone,Hardware,0,11,3.8,2,Support request: hardware on printer. Customer describes it as not working properly.,Medium
+TKT0235,22,Regular,Internet,Phone,Billing,119,7,9.6,1,There is a question problem affecting the customer's internet related to billing.,Low
+TKT0236,42,Regular,Laptop,Web,Hardware,48,1,4.2,5,User contacted support through web about hardware; says the problem is intermittent.,Medium
+TKT0237,51,New,Payment Gateway,Email,Billing,16,11,4.3,2,Customer reports billing issue with payment gateway; error while using the service.,High
+TKT0238,52,Regular,Payment Gateway,Web,Billing,48,3,2.9,2,Customer needs help because error; issue category is billing for payment gateway.,High
+TKT0239,20,Premium,Payment Gateway,Chat,Account,103,10,6.5,4,Support request: account on payment gateway. Customer describes it as slow.,Medium
+TKT0240,20,New,Mobile App,Chat,Login,57,9,4.6,1,User contacted support through chat about login; says the problem is blocked.,High
+TKT0241,26,New,Internet,Web,Payment,64,4,6.1,2,Support request: payment on internet. Customer describes it as unable to use.,High
+TKT0242,51,New,Smart TV,Phone,Payment,28,6,0.9,3,There is a minor issue problem affecting the customer's smart tv related to payment.,Medium
+TKT0243,49,Regular,Smart TV,Chat,Hardware,6,5,9.8,4,Support request: hardware on smart tv. Customer describes it as feature request.,Low
+TKT0244,66,New,Internet,Web,Hardware,68,7,11.4,2,User contacted support through web about hardware; says the problem is delayed.,Medium
+TKT0245,44,Premium,Printer,Chat,Login,53,8,4.6,5,User contacted support through chat about login; says the problem is confusing.,Medium
+TKT0246,41,Regular,Payment Gateway,Chat,Login,11,8,15.0,2,Customer reports login issue with payment gateway; intermittent while using the service.,Medium
+TKT0247,64,Premium,Printer,Email,Payment,85,8,12.8,2,Customer needs help because feature request; issue category is payment for printer.,Low
+TKT0248,30,Premium,Payment Gateway,Phone,Login,94,1,6.6,4,User contacted support through phone about login; says the problem is guidance.,Low
+TKT0249,38,Regular,Printer,Chat,Payment,99,4,10.3,4,Customer needs help because blocked; issue category is payment for printer.,High
+TKT0250,47,Regular,Payment Gateway,Phone,Billing,12,12,8.6,4,There is a intermittent problem affecting the customer's payment gateway related to billing.,Medium
+TKT0251,65,Regular,Payment Gateway,Phone,Billing,18,0,0.7,3,Support request: billing on payment gateway. Customer describes it as money deducted twice.,Critical
+TKT0252,32,Regular,Smart TV,Web,Payment,48,9,3.4,2,Customer needs help because complete outage; issue category is payment for smart tv.,Critical
+TKT0253,59,Regular,Printer,Phone,Hardware,94,7,6.9,4,User contacted support through phone about hardware; says the problem is minor issue.,Medium
+TKT0254,29,New,Payment Gateway,Chat,Billing,117,8,11.9,1,Support request: billing on payment gateway. Customer describes it as error.,High
+TKT0255,58,Regular,Mobile App,Email,Hardware,29,1,1.1,2,Customer reports hardware issue with mobile app; guidance while using the service.,Low
+TKT0256,57,New,Internet,Phone,Account,116,7,0.7,4,Customer reports account issue with internet; general help while using the service.,Low
+TKT0257,35,New,Smart TV,Web,Billing,68,4,4.0,1,Support request: billing on smart tv. Customer describes it as general help.,Low
+TKT0258,24,Premium,Printer,Web,Payment,67,2,0.4,2,User contacted support through web about payment; says the problem is unable to use.,High
+TKT0259,41,Regular,Payment Gateway,Phone,Hardware,51,7,3.9,5,User contacted support through phone about hardware; says the problem is unable to use.,High
+TKT0260,59,Regular,Laptop,Phone,Login,97,0,5.5,1,Customer needs help because cannot access critical service; issue category is login for laptop.,Critical
+TKT0261,28,New,Smart TV,Web,Login,10,7,1.8,4,There is a minor issue problem affecting the customer's smart tv related to login.,Medium
+TKT0262,48,New,Mobile App,Email,Account,34,0,4.0,1,There is a confusing problem affecting the customer's mobile app related to account.,Medium
+TKT0263,31,New,Smart TV,Email,Network,75,2,8.1,4,Customer reports network issue with smart tv; account hacked while using the service.,Critical
+TKT0264,52,Regular,Smart TV,Chat,Hardware,42,6,2.7,2,Customer reports hardware issue with smart tv; minor issue while using the service.,Medium
+TKT0265,39,New,Payment Gateway,Email,Payment,77,12,2.1,5,Support request: payment on payment gateway. Customer describes it as slow.,Medium
+TKT0266,32,Regular,Payment Gateway,Email,Hardware,45,8,3.8,4,Customer needs help because intermittent; issue category is hardware for payment gateway.,Medium
+TKT0267,69,New,Smart TV,Web,Billing,31,11,1.6,1,Customer reports billing issue with smart tv; information while using the service.,Low
+TKT0268,24,Regular,Internet,Chat,Network,11,0,14.3,3,Customer needs help because information; issue category is network for internet.,Low
+TKT0269,46,New,Payment Gateway,Email,Payment,71,8,4.3,5,Customer needs help because intermittent; issue category is payment for payment gateway.,Medium
+TKT0270,68,Regular,Mobile App,Phone,Billing,41,6,2.3,1,There is a feature request problem affecting the customer's mobile app related to billing.,Low
+TKT0271,42,Regular,Mobile App,Chat,Payment,21,2,4.9,3,There is a minor issue problem affecting the customer's mobile app related to payment.,Medium
+TKT0272,37,New,Laptop,Email,Network,61,12,3.8,1,There is a how to problem affecting the customer's laptop related to network.,Low
+TKT0273,24,Regular,Laptop,Web,Payment,17,4,3.5,1,Customer needs help because how to; issue category is payment for laptop.,Low
+TKT0274,39,Premium,Smart TV,Web,Network,55,10,2.7,5,User contacted support through web about network; says the problem is intermittent.,Medium
+TKT0275,38,Regular,Smart TV,Chat,Payment,37,11,2.6,4,Support request: payment on smart tv. Customer describes it as intermittent.,Medium
+TKT0276,25,Regular,Payment Gateway,Web,Hardware,119,9,0.9,2,Support request: hardware on payment gateway. Customer describes it as urgent.,High
+TKT0277,31,Premium,Laptop,Email,Hardware,56,12,10.3,3,Customer reports hardware issue with laptop; cannot access critical service while using the service.,Critical
+TKT0278,34,New,Internet,Web,Network,84,2,6.3,4,Customer needs help because failed; issue category is network for internet.,High
+TKT0279,62,Regular,Smart TV,Web,Billing,53,8,5.3,1,There is a feature request problem affecting the customer's smart tv related to billing.,Low
+TKT0280,60,New,Smart TV,Email,Payment,45,2,3.8,5,Customer reports payment issue with smart tv; repeated failure while using the service.,High
+TKT0281,24,Premium,Printer,Web,Network,1,1,1.8,3,User contacted support through web about network; says the problem is intermittent.,Medium
+TKT0282,67,Regular,Smart TV,Chat,Hardware,86,9,2.2,5,User contacted support through chat about hardware; says the problem is intermittent.,Medium
+TKT0283,25,New,Mobile App,Web,Hardware,106,11,1.1,2,There is a slow problem affecting the customer's mobile app related to hardware.,Medium
+TKT0284,24,Regular,Internet,Chat,Network,56,11,2.4,4,There is a intermittent problem affecting the customer's internet related to network.,Medium
+TKT0285,24,New,Mobile App,Email,Network,86,12,1.6,2,User contacted support through email about network; says the problem is general help.,Low
+TKT0286,32,Regular,Smart TV,Chat,Hardware,102,6,12.3,2,User contacted support through chat about hardware; says the problem is intermittent.,Medium
+TKT0287,46,New,Internet,Web,Billing,75,6,7.7,4,Customer reports billing issue with internet; failed while using the service.,High
+TKT0288,24,Regular,Laptop,Phone,Login,102,8,4.4,2,There is a blocked problem affecting the customer's laptop related to login.,High
+TKT0289,58,Regular,Internet,Email,Hardware,40,9,2.0,4,Support request: hardware on internet. Customer describes it as confusing.,Medium
+TKT0290,29,Regular,Mobile App,Phone,Hardware,104,10,1.6,3,Support request: hardware on mobile app. Customer describes it as confusing.,Medium
+TKT0291,25,Regular,Printer,Chat,Payment,23,5,3.6,2,Support request: payment on printer. Customer describes it as not working properly.,Medium
+TKT0292,49,Regular,Smart TV,Chat,Hardware,81,8,7.9,2,Support request: hardware on smart tv. Customer describes it as delayed.,Medium
+TKT0293,21,New,Payment Gateway,Chat,Hardware,110,5,1.1,1,Customer needs help because feature request; issue category is hardware for payment gateway.,Low
+TKT0294,63,Regular,Internet,Web,Hardware,107,7,6.3,4,User contacted support through web about hardware; says the problem is how to.,Low
+TKT0295,52,Regular,Mobile App,Chat,Network,36,2,2.4,4,Support request: network on mobile app. Customer describes it as guidance.,Low
+TKT0296,70,Regular,Internet,Email,Network,46,8,2.8,1,Customer needs help because blocked; issue category is network for internet.,High
+TKT0297,37,Regular,Internet,Email,Account,111,0,4.3,4,There is a delayed problem affecting the customer's internet related to account.,Medium
+TKT0298,31,Premium,Mobile App,Web,Login,103,11,2.0,5,There is a delayed problem affecting the customer's mobile app related to login.,Medium
+TKT0299,70,New,Smart TV,Web,Payment,26,12,3.4,1,Support request: payment on smart tv. Customer describes it as money deducted twice.,Critical
+TKT0300,36,Regular,Payment Gateway,Chat,Account,73,4,1.9,5,Customer reports account issue with payment gateway; not working properly while using the service.,Medium
+TKT0301,62,Premium,Internet,Email,Account,110,2,2.6,2,User contacted support through email about account; says the problem is guidance.,Low
+TKT0302,35,Regular,Laptop,Web,Billing,80,6,7.1,4,Customer needs help because repeated failure; issue category is billing for laptop.,High
+TKT0303,41,Regular,Mobile App,Web,Network,58,7,4.5,3,Support request: network on mobile app. Customer describes it as general help.,Low
+TKT0304,60,Regular,Printer,Email,Hardware,89,5,7.1,1,Support request: hardware on printer. Customer describes it as general help.,Low
+TKT0305,39,Regular,Internet,Chat,Network,70,9,2.4,2,Support request: network on internet. Customer describes it as not working properly.,Medium
+TKT0306,19,New,Payment Gateway,Email,Account,15,2,6.3,4,Customer needs help because data loss; issue category is account for payment gateway.,Critical
+TKT0307,37,Premium,Internet,Chat,Payment,20,4,0.8,1,There is a general help problem affecting the customer's internet related to payment.,Low
+TKT0308,64,New,Payment Gateway,Chat,Account,89,12,4.3,2,Customer needs help because information; issue category is account for payment gateway.,Low
+TKT0309,26,New,Printer,Email,Hardware,75,3,6.6,5,Customer needs help because unable to use; issue category is hardware for printer.,High
+TKT0310,26,Premium,Printer,Phone,Hardware,61,1,0.8,2,Customer needs help because general help; issue category is hardware for printer.,Low
+TKT0311,42,Regular,Mobile App,Email,Network,99,12,2.4,2,User contacted support through email about network; says the problem is guidance.,Low
+TKT0312,40,Regular,Smart TV,Email,Payment,92,3,4.3,2,Customer needs help because how to; issue category is payment for smart tv.,Low
+TKT0313,66,New,Internet,Chat,Login,15,9,8.3,4,There is a failed problem affecting the customer's internet related to login.,High
+TKT0314,33,New,Payment Gateway,Chat,Account,70,9,2.6,5,Support request: account on payment gateway. Customer describes it as account hacked.,Critical
+TKT0315,31,Premium,Printer,Email,Account,66,9,6.1,5,User contacted support through email about account; says the problem is not working properly.,Medium
+TKT0316,42,Regular,Payment Gateway,Email,Payment,14,3,10.8,4,Support request: payment on payment gateway. Customer describes it as error.,High
+TKT0317,54,Premium,Mobile App,Phone,Payment,53,5,6.3,5,User contacted support through phone about payment; says the problem is how to.,Low
+TKT0318,31,Regular,Mobile App,Email,Login,5,0,3.5,4,Support request: login on mobile app. Customer describes it as urgent.,High
+TKT0319,58,Regular,Printer,Web,Hardware,68,8,5.5,5,User contacted support through web about hardware; says the problem is slow.,Medium
+TKT0320,52,Regular,Payment Gateway,Email,Payment,41,6,2.5,5,Customer reports payment issue with payment gateway; guidance while using the service.,Low
+TKT0321,25,New,Internet,Chat,Login,58,9,4.5,5,Customer reports login issue with internet; intermittent while using the service.,Medium
+TKT0322,62,New,Printer,Chat,Account,1,2,3.7,4,There is a delayed problem affecting the customer's printer related to account.,Medium
+TKT0323,67,New,Printer,Phone,Payment,111,4,5.4,1,Customer reports payment issue with printer; minor issue while using the service.,Medium
+TKT0324,54,Regular,Internet,Phone,Network,80,1,3.0,4,Customer needs help because minor issue; issue category is network for internet.,Medium
+TKT0325,28,Premium,Mobile App,Web,Payment,32,12,5.6,1,Support request: payment on mobile app. Customer describes it as not working properly.,Medium
+TKT0326,18,Regular,Mobile App,Chat,Login,31,0,3.0,4,There is a unable to use problem affecting the customer's mobile app related to login.,High
+TKT0327,69,Premium,Laptop,Chat,Login,116,11,7.7,4,User contacted support through chat about login; says the problem is confusing.,Medium
+TKT0328,41,Regular,Internet,Phone,Login,15,8,3.2,1,User contacted support through phone about login; says the problem is confusing.,Medium
+TKT0329,36,Premium,Smart TV,Email,Login,99,4,0.4,3,Customer reports login issue with smart tv; how to while using the service.,Low
+TKT0330,65,New,Mobile App,Phone,Billing,79,3,1.7,4,There is a not working properly problem affecting the customer's mobile app related to billing.,Medium
+TKT0331,27,Regular,Internet,Chat,Billing,0,6,4.2,1,User contacted support through chat about billing; says the problem is delayed.,Medium
+TKT0332,42,Premium,Printer,Email,Login,108,11,12.3,3,Customer reports login issue with printer; minor issue while using the service.,Medium
+TKT0333,63,Regular,Laptop,Web,Login,35,1,7.5,1,User contacted support through web about login; says the problem is guidance.,Low
+TKT0334,65,Regular,Smart TV,Web,Network,10,9,0.3,1,Support request: network on smart tv. Customer describes it as data loss.,Critical
+TKT0335,60,Regular,Internet,Email,Login,16,3,1.0,3,There is a how to problem affecting the customer's internet related to login.,Low
+TKT0336,22,Regular,Internet,Phone,Network,120,3,9.1,2,Support request: network on internet. Customer describes it as money deducted twice.,Critical
+TKT0337,25,Regular,Mobile App,Chat,Network,68,5,6.6,2,Customer needs help because how to; issue category is network for mobile app.,Low
+TKT0338,70,New,Payment Gateway,Email,Account,90,11,16.6,5,Customer reports account issue with payment gateway; not working properly while using the service.,Medium
+TKT0339,43,New,Payment Gateway,Chat,Payment,65,0,2.9,3,There is a information problem affecting the customer's payment gateway related to payment.,Low
+TKT0340,65,Premium,Laptop,Email,Hardware,70,3,2.0,1,Customer needs help because blocked; issue category is hardware for laptop.,High
+TKT0341,30,New,Laptop,Email,Payment,105,6,4.4,3,Customer reports payment issue with laptop; guidance while using the service.,Low
+TKT0342,59,New,Payment Gateway,Email,Login,56,12,2.8,2,Customer reports login issue with payment gateway; delayed while using the service.,Medium
+TKT0343,28,New,Payment Gateway,Email,Hardware,118,9,8.5,4,Customer needs help because account hacked; issue category is hardware for payment gateway.,Critical
+TKT0344,35,New,Internet,Web,Payment,35,7,2.7,2,Customer reports payment issue with internet; delayed while using the service.,Medium
+TKT0345,53,Regular,Smart TV,Chat,Hardware,61,0,3.4,1,There is a error problem affecting the customer's smart tv related to hardware.,High
+TKT0346,58,Regular,Internet,Chat,Billing,102,8,1.7,1,Customer needs help because delayed; issue category is billing for internet.,Medium
+TKT0347,54,Regular,Payment Gateway,Web,Hardware,64,5,7.1,4,There is a urgent problem affecting the customer's payment gateway related to hardware.,High
+TKT0348,69,New,Payment Gateway,Chat,Network,60,8,1.8,3,Support request: network on payment gateway. Customer describes it as question.,Low
+TKT0349,52,New,Laptop,Email,Payment,104,12,5.6,1,User contacted support through email about payment; says the problem is complete outage.,Critical
+TKT0350,33,Premium,Internet,Phone,Payment,75,5,13.6,3,Support request: payment on internet. Customer describes it as delayed.,Medium
+TKT0351,54,Premium,Printer,Phone,Billing,24,12,0.7,4,Support request: billing on printer. Customer describes it as guidance.,Low
+TKT0352,32,New,Internet,Email,Payment,2,8,11.1,4,Customer reports payment issue with internet; confusing while using the service.,Medium
+TKT0353,29,Premium,Smart TV,Chat,Network,117,12,5.1,3,Customer reports network issue with smart tv; minor issue while using the service.,Medium
+TKT0354,22,Regular,Smart TV,Chat,Billing,47,11,1.5,4,Support request: billing on smart tv. Customer describes it as information.,Low
+TKT0355,45,New,Payment Gateway,Phone,Payment,101,10,4.5,4,There is a general help problem affecting the customer's payment gateway related to payment.,Low
+TKT0356,42,New,Smart TV,Phone,Billing,39,11,7.0,3,User contacted support through phone about billing; says the problem is guidance.,Low
+TKT0357,29,Premium,Mobile App,Web,Billing,77,5,2.1,5,User contacted support through web about billing; says the problem is question.,Low
+TKT0358,33,New,Mobile App,Web,Account,44,5,5.9,2,Customer reports account issue with mobile app; unable to use while using the service.,High
+TKT0359,33,Regular,Printer,Phone,Network,88,1,11.7,3,There is a failed problem affecting the customer's printer related to network.,High
+TKT0360,44,New,Printer,Email,Hardware,21,6,2.7,4,Customer needs help because repeated failure; issue category is hardware for printer.,High
+TKT0361,66,Premium,Internet,Email,Billing,87,3,1.7,2,Customer needs help because minor issue; issue category is billing for internet.,Medium
+TKT0362,22,New,Mobile App,Phone,Network,43,2,3.8,4,User contacted support through phone about network; says the problem is question.,Low
+TKT0363,63,Regular,Smart TV,Email,Billing,3,6,4.3,2,Support request: billing on smart tv. Customer describes it as error.,High
+TKT0364,44,New,Laptop,Email,Payment,89,8,8.8,5,There is a money deducted twice problem affecting the customer's laptop related to payment.,Critical
+TKT0365,53,New,Payment Gateway,Chat,Hardware,107,7,3.7,2,Customer reports hardware issue with payment gateway; blocked while using the service.,High
+TKT0366,56,Regular,Internet,Email,Account,61,3,2.9,1,Customer reports account issue with internet; minor issue while using the service.,Medium
+TKT0367,37,Premium,Printer,Phone,Hardware,100,6,1.7,4,Customer needs help because question; issue category is hardware for printer.,Low
+TKT0368,41,Regular,Payment Gateway,Email,Hardware,113,6,0.8,3,User contacted support through email about hardware; says the problem is money deducted twice.,Critical
+TKT0369,54,Regular,Payment Gateway,Web,Payment,7,2,1.2,1,Customer reports payment issue with payment gateway; not working properly while using the service.,Medium
+TKT0370,53,Premium,Smart TV,Web,Billing,7,6,1.2,5,Customer needs help because failed; issue category is billing for smart tv.,High
+TKT0371,37,Regular,Printer,Web,Payment,10,6,3.4,1,Support request: payment on printer. Customer describes it as data loss.,Critical
+TKT0372,28,New,Smart TV,Chat,Hardware,27,12,1.0,2,User contacted support through chat about hardware; says the problem is delayed.,Medium
+TKT0373,56,New,Mobile App,Web,Account,33,5,4.0,1,Customer reports account issue with mobile app; guidance while using the service.,Low
+TKT0374,18,Premium,Internet,Phone,Billing,100,11,13.4,5,Support request: billing on internet. Customer describes it as intermittent.,Medium
+TKT0375,55,Regular,Internet,Email,Payment,74,12,9.0,1,Customer reports payment issue with internet; confusing while using the service.,Medium
+TKT0376,34,Premium,Mobile App,Phone,Network,49,10,3.4,4,Support request: network on mobile app. Customer describes it as intermittent.,Medium
+TKT0377,56,Regular,Mobile App,Chat,Payment,87,11,19.2,4,Customer reports payment issue with mobile app; blocked while using the service.,High
+TKT0378,41,New,Payment Gateway,Chat,Hardware,2,5,4.4,3,There is a not working properly problem affecting the customer's payment gateway related to hardware.,Medium
+TKT0379,37,Premium,Internet,Email,Payment,95,7,4.8,3,There is a delayed problem affecting the customer's internet related to payment.,Medium
+TKT0380,65,New,Smart TV,Email,Payment,62,12,3.7,5,There is a error problem affecting the customer's smart tv related to payment.,High
+TKT0381,43,New,Smart TV,Chat,Account,17,12,4.1,5,Support request: account on smart tv. Customer describes it as blocked.,High
+TKT0382,47,Premium,Laptop,Chat,Payment,6,5,2.6,2,There is a question problem affecting the customer's laptop related to payment.,Low
+TKT0383,19,Regular,Internet,Web,Login,30,5,3.4,4,Support request: login on internet. Customer describes it as minor issue.,Medium
+TKT0384,62,Regular,Internet,Phone,Network,11,4,11.1,1,Customer needs help because minor issue; issue category is network for internet.,Medium
+TKT0385,61,Premium,Smart TV,Chat,Account,26,4,9.6,4,Support request: account on smart tv. Customer describes it as guidance.,Low
+TKT0386,29,Regular,Printer,Email,Payment,76,12,0.4,1,User contacted support through email about payment; says the problem is general help.,Low
+TKT0387,47,Regular,Payment Gateway,Phone,Hardware,32,3,1.1,4,There is a information problem affecting the customer's payment gateway related to hardware.,Low
+TKT0388,60,Regular,Smart TV,Web,Login,107,5,2.1,5,Support request: login on smart tv. Customer describes it as blocked.,High
+TKT0389,58,Regular,Payment Gateway,Email,Network,41,4,8.0,3,There is a urgent problem affecting the customer's payment gateway related to network.,High
+TKT0390,60,Premium,Smart TV,Chat,Billing,40,10,9.8,2,Customer reports billing issue with smart tv; how to while using the service.,Low
+TKT0391,65,Premium,Payment Gateway,Phone,Hardware,4,9,7.0,5,User contacted support through phone about hardware; says the problem is error.,High
+TKT0392,60,Regular,Printer,Chat,Account,45,8,1.5,3,User contacted support through chat about account; says the problem is intermittent.,Medium
+TKT0393,65,Regular,Smart TV,Chat,Hardware,33,11,2.7,5,User contacted support through chat about hardware; says the problem is failed.,High
+TKT0394,37,New,Payment Gateway,Email,Payment,53,12,6.0,3,There is a cannot access critical service problem affecting the customer's payment gateway related to payment.,Critical
+TKT0395,58,Premium,Payment Gateway,Web,Hardware,74,9,3.4,5,Customer reports hardware issue with payment gateway; question while using the service.,Low
+TKT0396,37,Premium,Laptop,Email,Hardware,52,0,3.1,2,User contacted support through email about hardware; says the problem is confusing.,Medium
+TKT0397,38,Premium,Payment Gateway,Web,Hardware,110,11,3.1,2,Customer reports hardware issue with payment gateway; money deducted twice while using the service.,Critical
+TKT0398,46,Regular,Printer,Chat,Login,35,3,9.1,2,Support request: login on printer. Customer describes it as slow.,Medium
+TKT0399,45,New,Internet,Email,Hardware,51,6,6.4,4,Customer needs help because repeated failure; issue category is hardware for internet.,High
+TKT0400,66,Regular,Smart TV,Chat,Login,106,8,3.2,2,Customer reports login issue with smart tv; information while using the service.,Low
+TKT0401,26,New,Printer,Chat,Network,13,6,5.3,5,Support request: network on printer. Customer describes it as urgent.,High
+TKT0402,64,Regular,Mobile App,Email,Network,66,9,1.3,5,There is a intermittent problem affecting the customer's mobile app related to network.,Medium
+TKT0403,66,Regular,Printer,Chat,Hardware,24,2,2.7,4,Customer reports hardware issue with printer; not working properly while using the service.,Medium
+TKT0404,50,New,Printer,Chat,Login,21,1,8.6,3,Customer reports login issue with printer; feature request while using the service.,Low
+TKT0405,56,Regular,Printer,Phone,Billing,6,10,0.9,1,Customer reports billing issue with printer; slow while using the service.,Medium
+TKT0406,34,Regular,Mobile App,Web,Login,60,11,6.4,2,User contacted support through web about login; says the problem is feature request.,Low
+TKT0407,60,Regular,Printer,Email,Account,66,4,0.4,5,Support request: account on printer. Customer describes it as unable to use.,High
+TKT0408,36,Regular,Internet,Email,Billing,14,12,12.4,1,Customer needs help because unable to use; issue category is billing for internet.,High
+TKT0409,63,Premium,Laptop,Phone,Payment,52,4,2.6,2,Customer reports payment issue with laptop; information while using the service.,Low
+TKT0410,60,Regular,Laptop,Web,Login,11,1,5.6,5,Customer needs help because slow; issue category is login for laptop.,Medium
+TKT0411,59,Regular,Mobile App,Email,Login,29,7,4.5,3,There is a information problem affecting the customer's mobile app related to login.,Low
+TKT0412,69,Premium,Mobile App,Chat,Network,86,5,4.7,4,Customer reports network issue with mobile app; not working properly while using the service.,Medium
+TKT0413,28,Premium,Mobile App,Email,Account,42,5,5.2,4,Support request: account on mobile app. Customer describes it as general help.,Low
+TKT0414,25,Regular,Printer,Email,Network,51,6,0.7,4,There is a guidance problem affecting the customer's printer related to network.,Low
+TKT0415,25,Regular,Printer,Web,Account,16,11,4.7,1,User contacted support through web about account; says the problem is failed.,High
+TKT0416,29,Premium,Smart TV,Web,Account,78,6,3.6,3,Support request: account on smart tv. Customer describes it as how to.,Low
+TKT0417,44,Regular,Printer,Chat,Hardware,56,0,2.7,1,There is a question problem affecting the customer's printer related to hardware.,Low
+TKT0418,51,Premium,Mobile App,Chat,Account,66,11,2.1,5,Customer reports account issue with mobile app; urgent while using the service.,High
+TKT0419,59,Regular,Printer,Chat,Account,49,2,4.8,5,Support request: account on printer. Customer describes it as minor issue.,Medium
+TKT0420,28,Regular,Printer,Chat,Hardware,9,12,1.7,4,There is a how to problem affecting the customer's printer related to hardware.,Low
+TKT0421,42,Regular,Payment Gateway,Email,Billing,51,3,8.4,1,Customer needs help because general help; issue category is billing for payment gateway.,Low
+TKT0422,38,New,Smart TV,Web,Hardware,15,7,5.9,1,Customer reports hardware issue with smart tv; intermittent while using the service.,Medium
+TKT0423,58,Premium,Mobile App,Email,Billing,38,8,5.0,5,User contacted support through email about billing; says the problem is confusing.,Medium
+TKT0424,47,Regular,Internet,Phone,Login,42,8,8.2,5,Support request: login on internet. Customer describes it as failed.,High
+TKT0425,66,Regular,Printer,Phone,Login,84,3,0.6,1,There is a slow problem affecting the customer's printer related to login.,Medium
+TKT0426,24,Regular,Printer,Phone,Network,5,2,1.3,4,User contacted support through phone about network; says the problem is minor issue.,Medium
+TKT0427,30,New,Printer,Web,Billing,15,6,6.1,2,Customer needs help because failed; issue category is billing for printer.,High
+TKT0428,58,New,Laptop,Phone,Hardware,107,10,2.2,5,Customer reports hardware issue with laptop; unable to use while using the service.,High
+TKT0429,49,Regular,Internet,Web,Billing,0,8,2.5,1,Support request: billing on internet. Customer describes it as failed.,High
+TKT0430,55,Premium,Smart TV,Web,Payment,22,11,1.1,2,Customer reports payment issue with smart tv; cannot access critical service while using the service.,Critical
+TKT0431,56,Regular,Smart TV,Phone,Hardware,117,11,1.7,2,There is a intermittent problem affecting the customer's smart tv related to hardware.,Medium
+TKT0432,44,Regular,Payment Gateway,Phone,Payment,77,11,8.6,5,There is a delayed problem affecting the customer's payment gateway related to payment.,Medium
+TKT0433,31,Regular,Smart TV,Phone,Billing,25,3,6.0,5,There is a repeated failure problem affecting the customer's smart tv related to billing.,High
+TKT0434,50,Premium,Printer,Chat,Account,69,11,4.8,3,Customer reports account issue with printer; failed while using the service.,High
+TKT0435,44,Regular,Smart TV,Web,Account,86,11,2.6,5,There is a repeated failure problem affecting the customer's smart tv related to account.,High
+TKT0436,27,Regular,Internet,Email,Login,6,10,4.6,1,User contacted support through email about login; says the problem is data loss.,Critical
+TKT0437,62,Regular,Laptop,Phone,Payment,100,4,9.1,2,Support request: payment on laptop. Customer describes it as question.,Low
+TKT0438,53,Regular,Internet,Email,Account,110,3,2.3,5,Customer needs help because general help; issue category is account for internet.,Low
+TKT0439,42,Regular,Printer,Phone,Login,53,12,4.1,3,Support request: login on printer. Customer describes it as how to.,Low
+TKT0440,58,New,Printer,Phone,Hardware,90,11,12.9,3,Support request: hardware on printer. Customer describes it as guidance.,Low
+TKT0441,46,Regular,Smart TV,Chat,Payment,22,10,6.9,1,User contacted support through chat about payment; says the problem is not working properly.,Medium
+TKT0442,53,Regular,Printer,Email,Hardware,33,2,2.6,2,Support request: hardware on printer. Customer describes it as complete outage.,Critical
+TKT0443,27,Regular,Mobile App,Phone,Payment,118,5,6.5,5,Customer reports payment issue with mobile app; unable to use while using the service.,High
+TKT0444,40,Regular,Printer,Phone,Billing,9,12,0.9,3,Support request: billing on printer. Customer describes it as blocked.,High
+TKT0445,52,Regular,Laptop,Email,Payment,68,6,3.9,1,There is a how to problem affecting the customer's laptop related to payment.,Low
+TKT0446,66,Regular,Laptop,Phone,Network,79,8,6.5,4,Support request: network on laptop. Customer describes it as guidance.,Low
+TKT0447,33,New,Printer,Email,Network,115,10,5.5,5,Support request: network on printer. Customer describes it as error.,High
+TKT0448,34,Regular,Mobile App,Phone,Login,69,11,6.5,3,Customer reports login issue with mobile app; how to while using the service.,Low
+TKT0449,30,Regular,Payment Gateway,Web,Network,41,8,7.5,1,Customer reports network issue with payment gateway; cannot access critical service while using the service.,Critical
+TKT0450,58,Regular,Smart TV,Email,Payment,99,3,5.8,4,Customer reports payment issue with smart tv; general help while using the service.,Low
+TKT0451,61,Regular,Printer,Web,Login,19,0,5.7,4,There is a general help problem affecting the customer's printer related to login.,Low
+TKT0452,22,New,Mobile App,Email,Network,73,3,4.9,3,Customer needs help because feature request; issue category is network for mobile app.,Low
+TKT0453,61,Regular,Printer,Web,Login,15,8,1.6,1,Support request: login on printer. Customer describes it as intermittent.,Medium
+TKT0454,50,Regular,Printer,Email,Login,13,4,8.6,3,Support request: login on printer. Customer describes it as information.,Low
+TKT0455,48,Regular,Internet,Web,Account,20,8,4.0,2,User contacted support through web about account; says the problem is question.,Low
+TKT0456,61,Premium,Smart TV,Phone,Payment,113,12,6.8,3,Customer reports payment issue with smart tv; urgent while using the service.,High
+TKT0457,56,New,Smart TV,Chat,Login,50,8,8.0,5,Customer reports login issue with smart tv; confusing while using the service.,Medium
+TKT0458,27,New,Printer,Phone,Account,20,2,2.7,2,Support request: account on printer. Customer describes it as confusing.,Medium
+TKT0459,66,New,Laptop,Email,Billing,119,8,2.9,4,Support request: billing on laptop. Customer describes it as unable to use.,High
+TKT0460,55,Regular,Printer,Email,Payment,62,5,3.2,3,User contacted support through email about payment; says the problem is general help.,Low
+TKT0461,38,Regular,Laptop,Email,Login,62,7,9.7,3,Support request: login on laptop. Customer describes it as failed.,High
+TKT0462,45,Regular,Printer,Chat,Network,21,0,1.9,3,User contacted support through chat about network; says the problem is urgent.,High
+TKT0463,61,Regular,Printer,Web,Network,93,5,10.8,4,Customer needs help because failed; issue category is network for printer.,High
+TKT0464,56,Regular,Payment Gateway,Web,Payment,10,4,4.8,2,Support request: payment on payment gateway. Customer describes it as minor issue.,Medium
+TKT0465,58,Regular,Printer,Email,Login,3,9,5.1,5,Customer needs help because feature request; issue category is login for printer.,Low
+TKT0466,48,Regular,Laptop,Email,Billing,83,12,7.7,2,There is a blocked problem affecting the customer's laptop related to billing.,High
+TKT0467,23,New,Smart TV,Phone,Billing,50,5,4.4,5,Customer reports billing issue with smart tv; confusing while using the service.,Medium
+TKT0468,28,Regular,Smart TV,Chat,Payment,22,9,8.6,5,User contacted support through chat about payment; says the problem is error.,High
+TKT0469,22,New,Internet,Phone,Hardware,33,5,2.7,2,Customer reports hardware issue with internet; failed while using the service.,High
+TKT0470,20,Regular,Smart TV,Phone,Hardware,83,5,10.6,1,Support request: hardware on smart tv. Customer describes it as unable to use.,High
+TKT0471,42,Regular,Payment Gateway,Phone,Billing,83,6,2.9,3,Support request: billing on payment gateway. Customer describes it as failed.,High
+TKT0472,43,Regular,Mobile App,Phone,Payment,45,5,10.8,4,Customer needs help because blocked; issue category is payment for mobile app.,High
+TKT0473,50,Regular,Mobile App,Chat,Payment,82,4,3.0,2,User contacted support through chat about payment; says the problem is account hacked.,Critical
+TKT0474,64,Regular,Payment Gateway,Email,Hardware,14,7,3.3,4,Customer needs help because information; issue category is hardware for payment gateway.,Low
+TKT0475,54,New,Laptop,Web,Login,75,2,1.7,2,Support request: login on laptop. Customer describes it as guidance.,Low
+TKT0476,51,New,Smart TV,Chat,Network,51,9,2.1,5,Customer reports network issue with smart tv; guidance while using the service.,Low
+TKT0477,56,Premium,Printer,Phone,Payment,60,7,4.1,2,User contacted support through phone about payment; says the problem is data loss.,Critical
+TKT0478,60,Regular,Smart TV,Chat,Payment,65,4,5.0,2,There is a blocked problem affecting the customer's smart tv related to payment.,High
+TKT0479,24,New,Smart TV,Email,Hardware,2,3,8.2,5,Support request: hardware on smart tv. Customer describes it as money deducted twice.,Critical
+TKT0480,20,New,Laptop,Email,Billing,112,12,3.5,5,Support request: billing on laptop. Customer describes it as blocked.,High
+TKT0481,70,Regular,Mobile App,Web,Billing,0,12,5.5,4,Support request: billing on mobile app. Customer describes it as blocked.,High
+TKT0482,40,New,Mobile App,Web,Hardware,75,12,4.7,5,Customer reports hardware issue with mobile app; intermittent while using the service.,Medium
+TKT0483,56,Regular,Payment Gateway,Web,Login,112,8,6.0,4,There is a not working properly problem affecting the customer's payment gateway related to login.,Medium
+TKT0484,18,Regular,Printer,Email,Login,48,10,2.4,2,There is a feature request problem affecting the customer's printer related to login.,Low
+TKT0485,34,Regular,Mobile App,Chat,Billing,109,8,2.7,4,Support request: billing on mobile app. Customer describes it as not working properly.,Medium
+TKT0486,68,Regular,Payment Gateway,Web,Hardware,71,7,2.4,2,There is a confusing problem affecting the customer's payment gateway related to hardware.,Medium
+TKT0487,67,Premium,Internet,Phone,Billing,90,6,9.3,2,Customer reports billing issue with internet; not working properly while using the service.,Medium
+TKT0488,68,New,Internet,Chat,Billing,43,12,10.6,5,Support request: billing on internet. Customer describes it as error.,High
+TKT0489,69,New,Printer,Email,Account,11,2,2.6,4,Support request: account on printer. Customer describes it as unable to use.,High
+TKT0490,20,New,Mobile App,Phone,Login,92,6,2.6,4,Support request: login on mobile app. Customer describes it as confusing.,Medium
+TKT0491,49,Premium,Payment Gateway,Email,Payment,56,0,6.6,2,Support request: payment on payment gateway. Customer describes it as repeated failure.,High
+TKT0492,41,Regular,Mobile App,Chat,Account,30,10,11.4,1,User contacted support through chat about account; says the problem is slow.,Medium
+TKT0493,55,Regular,Payment Gateway,Web,Hardware,25,8,13.1,1,Customer reports hardware issue with payment gateway; how to while using the service.,Low
+TKT0494,40,Regular,Smart TV,Phone,Billing,44,4,2.5,2,Support request: billing on smart tv. Customer describes it as security breach.,Critical
+TKT0495,44,Regular,Internet,Web,Network,64,1,3.0,5,Customer reports network issue with internet; money deducted twice while using the service.,Critical
+TKT0496,70,Premium,Payment Gateway,Email,Network,101,9,5.2,3,Customer needs help because confusing; issue category is network for payment gateway.,Medium
+TKT0497,61,Regular,Smart TV,Web,Network,58,9,5.3,1,Customer needs help because data loss; issue category is network for smart tv.,Critical
+TKT0498,62,Regular,Mobile App,Web,Payment,29,12,3.6,3,Customer needs help because general help; issue category is payment for mobile app.,Low
+TKT0499,36,Regular,Smart TV,Email,Network,11,6,2.1,3,Customer reports network issue with smart tv; money deducted twice while using the service.,Critical
+TKT0500,35,Regular,Laptop,Web,Payment,23,11,4.1,2,Customer needs help because confusing; issue category is payment for laptop.,Medium
+TKT0501,30,Premium,Laptop,Chat,Payment,106,3,13.1,5,There is a failed problem affecting the customer's laptop related to payment.,High
+TKT0502,49,Premium,Mobile App,Email,Account,78,0,2.7,5,Customer reports account issue with mobile app; general help while using the service.,Low
+TKT0503,49,Regular,Payment Gateway,Phone,Billing,23,12,4.9,5,There is a urgent problem affecting the customer's payment gateway related to billing.,High
+TKT0504,52,New,Smart TV,Chat,Hardware,4,8,18.8,3,Customer needs help because intermittent; issue category is hardware for smart tv.,Medium
+TKT0505,47,Premium,Laptop,Web,Account,40,11,2.7,1,Customer reports account issue with laptop; security breach while using the service.,Critical
+TKT0506,29,Regular,Internet,Email,Billing,70,4,6.8,2,There is a urgent problem affecting the customer's internet related to billing.,High
+TKT0507,31,Regular,Smart TV,Phone,Hardware,53,11,13.4,3,There is a intermittent problem affecting the customer's smart tv related to hardware.,Medium
+TKT0508,61,New,Payment Gateway,Web,Payment,29,1,6.4,3,User contacted support through web about payment; says the problem is security breach.,Critical
+TKT0509,48,New,Internet,Chat,Account,103,0,8.9,2,Customer needs help because delayed; issue category is account for internet.,Medium
+TKT0510,53,Regular,Printer,Phone,Network,109,9,7.4,1,Customer needs help because not working properly; issue category is network for printer.,Medium
+TKT0511,58,New,Laptop,Email,Network,12,7,6.0,3,There is a how to problem affecting the customer's laptop related to network.,Low
+TKT0512,40,Regular,Smart TV,Phone,Hardware,111,10,10.4,5,User contacted support through phone about hardware; says the problem is slow.,Medium
+TKT0513,38,Premium,Printer,Chat,Network,86,8,6.6,4,Customer needs help because not working properly; issue category is network for printer.,Medium
+TKT0514,58,Regular,Internet,Phone,Payment,103,5,3.7,4,Support request: payment on internet. Customer describes it as money deducted twice.,Critical
+TKT0515,38,New,Mobile App,Email,Payment,83,4,4.7,3,Support request: payment on mobile app. Customer describes it as not working properly.,Medium
+TKT0516,55,Regular,Payment Gateway,Web,Network,66,7,5.5,4,User contacted support through web about network; says the problem is repeated failure.,High
+TKT0517,65,Regular,Mobile App,Chat,Account,89,11,3.0,1,User contacted support through chat about account; says the problem is information.,Low
+TKT0518,21,New,Mobile App,Email,Hardware,3,12,4.8,4,Support request: hardware on mobile app. Customer describes it as feature request.,Low
+TKT0519,59,Regular,Mobile App,Email,Payment,119,6,4.3,3,User contacted support through email about payment; says the problem is unable to use.,High
+TKT0520,28,Regular,Payment Gateway,Web,Payment,3,0,6.6,3,There is a feature request problem affecting the customer's payment gateway related to payment.,Low
+TKT0521,52,Regular,Internet,Phone,Payment,22,9,15.8,5,Customer needs help because cannot access critical service; issue category is payment for internet.,Critical
+TKT0522,37,Regular,Printer,Web,Account,116,5,5.0,4,Support request: account on printer. Customer describes it as blocked.,High
+TKT0523,27,Regular,Mobile App,Web,Hardware,38,0,11.6,1,Support request: hardware on mobile app. Customer describes it as information.,Low
+TKT0524,62,Regular,Laptop,Phone,Billing,118,7,6.5,4,There is a unable to use problem affecting the customer's laptop related to billing.,High
+TKT0525,41,Regular,Internet,Phone,Login,24,6,4.8,5,Customer needs help because feature request; issue category is login for internet.,Low
+TKT0526,23,Premium,Laptop,Web,Payment,54,10,2.9,2,Support request: payment on laptop. Customer describes it as not working properly.,Medium
+TKT0527,69,Regular,Smart TV,Phone,Account,34,6,4.8,2,Customer reports account issue with smart tv; blocked while using the service.,High
+TKT0528,35,Regular,Payment Gateway,Email,Billing,89,9,4.6,4,User contacted support through email about billing; says the problem is how to.,Low
+TKT0529,24,Premium,Laptop,Email,Login,36,4,2.3,2,Customer needs help because delayed; issue category is login for laptop.,Medium
+TKT0530,39,New,Laptop,Email,Hardware,53,4,2.6,4,There is a failed problem affecting the customer's laptop related to hardware.,High
+TKT0531,35,New,Mobile App,Phone,Payment,99,6,5.5,1,Support request: payment on mobile app. Customer describes it as slow.,Medium
+TKT0532,67,Premium,Laptop,Phone,Login,91,3,11.5,4,Customer needs help because slow; issue category is login for laptop.,Medium
+TKT0533,60,Regular,Mobile App,Chat,Login,26,7,4.0,4,There is a feature request problem affecting the customer's mobile app related to login.,Low
+TKT0534,25,Regular,Laptop,Email,Billing,32,7,1.0,3,User contacted support through email about billing; says the problem is security breach.,Critical
+TKT0535,45,Premium,Mobile App,Chat,Payment,41,0,1.7,2,There is a minor issue problem affecting the customer's mobile app related to payment.,Medium
+TKT0536,68,New,Internet,Chat,Login,88,7,6.9,5,User contacted support through chat about login; says the problem is confusing.,Medium
+TKT0537,57,New,Mobile App,Chat,Login,43,12,1.2,1,Customer reports login issue with mobile app; minor issue while using the service.,Medium
+TKT0538,53,New,Laptop,Email,Payment,100,10,7.7,3,Customer needs help because not working properly; issue category is payment for laptop.,Medium
+TKT0539,20,Regular,Mobile App,Web,Payment,62,11,6.6,4,Support request: payment on mobile app. Customer describes it as urgent.,High
+TKT0540,40,New,Printer,Web,Payment,41,11,3.9,4,There is a confusing problem affecting the customer's printer related to payment.,Medium
+TKT0541,36,New,Smart TV,Chat,Payment,104,4,2.3,5,There is a data loss problem affecting the customer's smart tv related to payment.,Critical
+TKT0542,41,Regular,Printer,Web,Login,99,9,3.4,2,There is a confusing problem affecting the customer's printer related to login.,Medium
+TKT0543,67,New,Printer,Web,Account,70,2,5.4,5,There is a error problem affecting the customer's printer related to account.,High
+TKT0544,22,New,Printer,Phone,Billing,5,2,1.3,2,Customer reports billing issue with printer; minor issue while using the service.,Medium
+TKT0545,42,New,Internet,Chat,Billing,84,7,10.8,5,Support request: billing on internet. Customer describes it as general help.,Low
+TKT0546,22,Regular,Payment Gateway,Email,Billing,1,3,5.4,4,Customer reports billing issue with payment gateway; repeated failure while using the service.,High
+TKT0547,70,Regular,Printer,Email,Account,47,12,5.8,1,Support request: account on printer. Customer describes it as intermittent.,Medium
+TKT0548,51,Premium,Mobile App,Email,Login,12,1,6.6,2,Support request: login on mobile app. Customer describes it as guidance.,Low
+TKT0549,65,Regular,Laptop,Chat,Payment,71,6,10.1,1,Support request: payment on laptop. Customer describes it as confusing.,Medium
+TKT0550,53,Premium,Internet,Web,Payment,51,8,4.8,3,User contacted support through web about payment; says the problem is delayed.,Medium
+TKT0551,38,Premium,Smart TV,Web,Network,108,5,6.9,4,Customer needs help because confusing; issue category is network for smart tv.,Medium
+TKT0552,67,Regular,Payment Gateway,Chat,Payment,70,11,2.3,3,There is a error problem affecting the customer's payment gateway related to payment.,High
+TKT0553,56,New,Internet,Web,Login,2,8,13.1,2,There is a complete outage problem affecting the customer's internet related to login.,Critical
+TKT0554,70,Premium,Laptop,Chat,Login,35,8,4.6,5,Support request: login on laptop. Customer describes it as general help.,Low
+TKT0555,27,New,Smart TV,Chat,Hardware,17,4,2.3,3,Support request: hardware on smart tv. Customer describes it as not working properly.,Medium
+TKT0556,31,New,Payment Gateway,Phone,Hardware,93,1,2.9,3,Customer needs help because feature request; issue category is hardware for payment gateway.,Low
+TKT0557,64,Regular,Printer,Email,Network,103,9,0.6,4,Customer reports network issue with printer; question while using the service.,Low
+TKT0558,25,Premium,Payment Gateway,Phone,Hardware,111,12,2.9,2,Support request: hardware on payment gateway. Customer describes it as error.,High
+TKT0559,38,New,Printer,Web,Billing,69,9,0.2,2,There is a account hacked problem affecting the customer's printer related to billing.,Critical
+TKT0560,46,New,Laptop,Chat,Account,96,9,7.3,5,Support request: account on laptop. Customer describes it as intermittent.,Medium
+TKT0561,39,Regular,Internet,Phone,Payment,10,7,5.7,5,Customer reports payment issue with internet; guidance while using the service.,Low
+TKT0562,26,Regular,Payment Gateway,Email,Hardware,97,2,1.8,4,Support request: hardware on payment gateway. Customer describes it as minor issue.,Medium
+TKT0563,33,Regular,Internet,Chat,Account,31,1,4.0,3,Customer needs help because feature request; issue category is account for internet.,Low
+TKT0564,41,New,Smart TV,Email,Hardware,44,3,4.2,3,There is a intermittent problem affecting the customer's smart tv related to hardware.,Medium
+TKT0565,70,New,Mobile App,Phone,Network,102,7,1.4,5,User contacted support through phone about network; says the problem is confusing.,Medium
+TKT0566,23,Regular,Laptop,Chat,Payment,14,11,3.5,1,User contacted support through chat about payment; says the problem is minor issue.,Medium
+TKT0567,37,New,Laptop,Phone,Account,57,7,4.3,1,There is a account hacked problem affecting the customer's laptop related to account.,Critical
+TKT0568,53,New,Smart TV,Chat,Billing,61,9,3.4,2,Customer reports billing issue with smart tv; information while using the service.,Low
+TKT0569,30,Regular,Printer,Email,Login,101,11,2.3,5,There is a not working properly problem affecting the customer's printer related to login.,Medium
+TKT0570,60,New,Printer,Email,Account,109,10,1.7,3,Customer reports account issue with printer; information while using the service.,Low
+TKT0571,63,New,Printer,Web,Hardware,12,5,3.3,4,Support request: hardware on printer. Customer describes it as feature request.,Low
+TKT0572,63,Regular,Laptop,Chat,Hardware,2,0,2.6,2,Support request: hardware on laptop. Customer describes it as confusing.,Medium
+TKT0573,61,Regular,Internet,Web,Login,45,5,6.3,3,User contacted support through web about login; says the problem is not working properly.,Medium
+TKT0574,42,Premium,Smart TV,Phone,Account,113,0,10.5,5,There is a complete outage problem affecting the customer's smart tv related to account.,Critical
+TKT0575,42,Regular,Payment Gateway,Web,Login,66,10,7.9,5,User contacted support through web about login; says the problem is general help.,Low
+TKT0576,39,Regular,Smart TV,Chat,Network,57,8,4.4,2,User contacted support through chat about network; says the problem is confusing.,Medium
+TKT0577,63,Premium,Smart TV,Chat,Network,115,8,2.4,2,Customer needs help because repeated failure; issue category is network for smart tv.,High
+TKT0578,64,Regular,Laptop,Chat,Billing,15,2,7.8,3,User contacted support through chat about billing; says the problem is security breach.,Critical
+TKT0579,65,Premium,Payment Gateway,Web,Network,119,10,6.6,3,User contacted support through web about network; says the problem is error.,High
+TKT0580,35,New,Mobile App,Chat,Billing,77,9,10.0,5,User contacted support through chat about billing; says the problem is blocked.,High
+TKT0581,26,Regular,Laptop,Email,Account,64,9,4.8,4,There is a intermittent problem affecting the customer's laptop related to account.,Medium
+TKT0582,32,Regular,Internet,Web,Payment,4,6,12.7,1,There is a guidance problem affecting the customer's internet related to payment.,Low
+TKT0583,46,Regular,Laptop,Chat,Login,110,9,4.8,4,There is a money deducted twice problem affecting the customer's laptop related to login.,Critical
+TKT0584,65,Regular,Laptop,Web,Login,105,6,2.4,3,Customer needs help because security breach; issue category is login for laptop.,Critical
+TKT0585,70,Regular,Printer,Email,Hardware,112,0,2.8,2,Support request: hardware on printer. Customer describes it as error.,High
+TKT0586,21,Regular,Printer,Email,Billing,24,4,6.1,4,Customer needs help because minor issue; issue category is billing for printer.,Medium
+TKT0587,21,New,Payment Gateway,Web,Network,88,8,2.6,2,Customer needs help because security breach; issue category is network for payment gateway.,Critical
+TKT0588,67,Regular,Internet,Email,Login,74,11,12.6,5,User contacted support through email about login; says the problem is failed.,High
+TKT0589,63,New,Payment Gateway,Web,Hardware,114,3,5.7,4,Customer reports hardware issue with payment gateway; confusing while using the service.,Medium
+TKT0590,25,Regular,Printer,Chat,Login,90,7,4.3,3,Customer reports login issue with printer; question while using the service.,Low
+TKT0591,67,Regular,Internet,Chat,Hardware,21,5,4.6,5,User contacted support through chat about hardware; says the problem is slow.,Medium
+TKT0592,37,Regular,Laptop,Chat,Login,39,11,3.4,4,There is a how to problem affecting the customer's laptop related to login.,Low
+TKT0593,66,Premium,Mobile App,Chat,Login,32,0,0.8,4,Customer needs help because blocked; issue category is login for mobile app.,High
+TKT0594,31,Regular,Smart TV,Email,Hardware,75,10,2.8,4,Customer needs help because money deducted twice; issue category is hardware for smart tv.,Critical
+TKT0595,57,New,Mobile App,Email,Billing,80,8,11.6,2,Customer reports billing issue with mobile app; not working properly while using the service.,Medium
+TKT0596,54,New,Mobile App,Phone,Login,107,9,4.9,3,There is a general help problem affecting the customer's mobile app related to login.,Low
+TKT0597,61,Regular,Mobile App,Email,Payment,36,9,8.5,5,Support request: payment on mobile app. Customer describes it as money deducted twice.,Critical
+TKT0598,23,Regular,Laptop,Web,Network,98,4,8.7,3,There is a unable to use problem affecting the customer's laptop related to network.,High
+TKT0599,48,Premium,Mobile App,Web,Login,17,1,4.0,3,There is a complete outage problem affecting the customer's mobile app related to login.,Critical
+TKT0600,24,Regular,Smart TV,Chat,Billing,73,11,6.6,5,Customer reports billing issue with smart tv; slow while using the service.,Medium
+TKT0601,51,Regular,Printer,Phone,Network,73,9,0.9,3,User contacted support through phone about network; says the problem is not working properly.,Medium
+TKT0602,32,Regular,Internet,Web,Payment,90,4,11.0,2,Customer reports payment issue with internet; blocked while using the service.,High
+TKT0603,44,Regular,Internet,Email,Payment,52,0,10.4,3,There is a feature request problem affecting the customer's internet related to payment.,Low
+TKT0604,36,New,Printer,Chat,Payment,32,12,6.0,1,There is a minor issue problem affecting the customer's printer related to payment.,Medium
+TKT0605,39,Regular,Smart TV,Phone,Login,43,6,5.1,5,Support request: login on smart tv. Customer describes it as minor issue.,Medium
+TKT0606,48,Regular,Laptop,Chat,Network,117,7,4.1,1,User contacted support through chat about network; says the problem is cannot access critical service.,Critical
+TKT0607,47,Premium,Printer,Web,Billing,100,6,9.2,1,Support request: billing on printer. Customer describes it as not working properly.,Medium
+TKT0608,54,Regular,Printer,Phone,Login,87,5,7.2,3,Customer reports login issue with printer; delayed while using the service.,Medium
+TKT0609,52,Regular,Payment Gateway,Email,Hardware,107,2,3.1,5,Support request: hardware on payment gateway. Customer describes it as cannot access critical service.,Critical
+TKT0610,38,Premium,Smart TV,Email,Network,90,0,1.5,3,Customer needs help because minor issue; issue category is network for smart tv.,Medium
+TKT0611,51,Regular,Laptop,Phone,Network,38,2,1.2,1,There is a guidance problem affecting the customer's laptop related to network.,Low
+TKT0612,50,Regular,Laptop,Email,Login,19,3,9.1,3,Customer needs help because error; issue category is login for laptop.,High
+TKT0613,70,Regular,Smart TV,Phone,Payment,120,8,4.0,2,User contacted support through phone about payment; says the problem is unable to use.,High
+TKT0614,18,Regular,Internet,Web,Billing,39,0,5.9,5,Customer reports billing issue with internet; unable to use while using the service.,High
+TKT0615,37,Regular,Mobile App,Email,Account,2,9,4.4,3,User contacted support through email about account; says the problem is minor issue.,Medium
+TKT0616,60,Regular,Laptop,Phone,Network,15,4,1.2,2,User contacted support through phone about network; says the problem is intermittent.,Medium
+TKT0617,38,New,Mobile App,Email,Network,34,2,0.9,3,Support request: network on mobile app. Customer describes it as feature request.,Low
+TKT0618,46,Regular,Mobile App,Phone,Network,6,2,2.9,1,Customer needs help because feature request; issue category is network for mobile app.,Low
+TKT0619,43,Regular,Mobile App,Email,Login,22,11,3.1,5,Support request: login on mobile app. Customer describes it as data loss.,Critical
+TKT0620,70,Regular,Printer,Web,Network,25,11,3.1,5,Customer reports network issue with printer; urgent while using the service.,High
+TKT0621,24,New,Internet,Chat,Account,58,4,3.2,4,Customer needs help because data loss; issue category is account for internet.,Critical
+TKT0622,41,Premium,Laptop,Chat,Billing,50,2,15.1,3,There is a information problem affecting the customer's laptop related to billing.,Low
+TKT0623,47,Regular,Mobile App,Email,Network,108,2,8.5,3,There is a intermittent problem affecting the customer's mobile app related to network.,Medium
+TKT0624,38,Regular,Laptop,Email,Account,71,10,5.0,1,There is a unable to use problem affecting the customer's laptop related to account.,High
+TKT0625,28,New,Internet,Web,Payment,61,6,3.9,1,There is a confusing problem affecting the customer's internet related to payment.,Medium
+TKT0626,68,Regular,Printer,Web,Hardware,43,8,4.0,2,User contacted support through web about hardware; says the problem is feature request.,Low
+TKT0627,38,New,Mobile App,Web,Billing,71,1,7.0,4,User contacted support through web about billing; says the problem is error.,High
+TKT0628,67,Regular,Internet,Email,Account,104,6,3.9,3,Customer needs help because confusing; issue category is account for internet.,Medium
+TKT0629,66,New,Mobile App,Email,Payment,81,12,7.9,1,User contacted support through email about payment; says the problem is blocked.,High
+TKT0630,30,Regular,Internet,Phone,Billing,26,10,5.4,3,There is a error problem affecting the customer's internet related to billing.,High
+TKT0631,40,Premium,Printer,Phone,Hardware,11,9,15.2,1,Support request: hardware on printer. Customer describes it as minor issue.,Medium
+TKT0632,53,Premium,Internet,Chat,Login,6,0,3.7,5,There is a complete outage problem affecting the customer's internet related to login.,Critical
+TKT0633,43,New,Payment Gateway,Email,Account,80,5,8.9,4,Customer needs help because feature request; issue category is account for payment gateway.,Low
+TKT0634,30,Regular,Smart TV,Chat,Hardware,71,6,1.6,3,Customer needs help because delayed; issue category is hardware for smart tv.,Medium
+TKT0635,19,New,Printer,Chat,Login,18,11,2.5,4,Customer needs help because general help; issue category is login for printer.,Low
+TKT0636,68,New,Laptop,Email,Hardware,89,9,13.9,4,Support request: hardware on laptop. Customer describes it as data loss.,Critical
+TKT0637,40,Regular,Smart TV,Web,Hardware,28,2,7.7,4,Support request: hardware on smart tv. Customer describes it as how to.,Low
+TKT0638,52,Regular,Internet,Chat,Network,73,5,6.0,1,Customer reports network issue with internet; how to while using the service.,Low
+TKT0639,23,New,Printer,Phone,Hardware,18,11,17.7,5,There is a minor issue problem affecting the customer's printer related to hardware.,Medium
+TKT0640,60,New,Mobile App,Email,Account,85,1,4.0,5,Support request: account on mobile app. Customer describes it as minor issue.,Medium
+TKT0641,47,Regular,Mobile App,Phone,Login,65,7,8.9,5,There is a intermittent problem affecting the customer's mobile app related to login.,Medium
+TKT0642,65,New,Payment Gateway,Phone,Account,38,11,9.3,5,There is a confusing problem affecting the customer's payment gateway related to account.,Medium
+TKT0643,69,Regular,Internet,Chat,Account,94,9,12.0,1,There is a information problem affecting the customer's internet related to account.,Low
+TKT0644,26,Premium,Laptop,Email,Network,78,4,1.5,3,There is a not working properly problem affecting the customer's laptop related to network.,Medium
+TKT0645,60,Premium,Mobile App,Chat,Account,57,5,4.0,2,There is a guidance problem affecting the customer's mobile app related to account.,Low
+TKT0646,39,New,Laptop,Web,Billing,10,2,5.3,5,User contacted support through web about billing; says the problem is unable to use.,High
+TKT0647,58,New,Internet,Web,Hardware,21,3,11.8,5,There is a repeated failure problem affecting the customer's internet related to hardware.,High
+TKT0648,48,New,Payment Gateway,Email,Hardware,38,7,5.8,5,User contacted support through email about hardware; says the problem is how to.,Low
+TKT0649,45,Regular,Printer,Web,Payment,1,4,9.3,4,Customer needs help because confusing; issue category is payment for printer.,Medium
+TKT0650,40,New,Smart TV,Email,Billing,108,6,1.3,5,There is a repeated failure problem affecting the customer's smart tv related to billing.,High
+TKT0651,47,Regular,Payment Gateway,Email,Billing,98,10,3.3,2,Support request: billing on payment gateway. Customer describes it as intermittent.,Medium
+TKT0652,53,Regular,Smart TV,Phone,Payment,1,10,10.4,1,Customer reports payment issue with smart tv; urgent while using the service.,High
+TKT0653,64,Regular,Mobile App,Email,Network,36,4,3.6,2,Customer reports network issue with mobile app; guidance while using the service.,Low
+TKT0654,56,Premium,Mobile App,Email,Account,81,1,4.2,1,Customer reports account issue with mobile app; guidance while using the service.,Low
+TKT0655,69,Regular,Laptop,Web,Account,23,1,11.7,2,There is a security breach problem affecting the customer's laptop related to account.,Critical
+TKT0656,62,Regular,Printer,Email,Network,115,10,2.0,3,There is a intermittent problem affecting the customer's printer related to network.,Medium
+TKT0657,39,Regular,Mobile App,Phone,Hardware,7,4,2.4,3,User contacted support through phone about hardware; says the problem is how to.,Low
+TKT0658,49,Regular,Internet,Chat,Payment,13,2,1.2,5,Customer needs help because minor issue; issue category is payment for internet.,Medium
+TKT0659,24,Premium,Printer,Email,Account,4,1,12.0,1,Support request: account on printer. Customer describes it as information.,Low
+TKT0660,58,Premium,Internet,Email,Payment,0,0,8.3,4,There is a repeated failure problem affecting the customer's internet related to payment.,High
+TKT0661,67,Regular,Payment Gateway,Web,Billing,62,7,8.2,4,Customer needs help because general help; issue category is billing for payment gateway.,Low
+TKT0662,25,New,Mobile App,Chat,Account,72,8,3.2,3,There is a error problem affecting the customer's mobile app related to account.,High
+TKT0663,41,Regular,Internet,Email,Account,68,5,1.1,1,Customer needs help because unable to use; issue category is account for internet.,High
+TKT0664,60,New,Payment Gateway,Chat,Login,24,4,0.8,4,Customer reports login issue with payment gateway; error while using the service.,High
+TKT0665,65,New,Payment Gateway,Web,Account,24,2,10.4,1,User contacted support through web about account; says the problem is error.,High
+TKT0666,59,Regular,Smart TV,Chat,Login,39,7,6.3,5,Customer needs help because feature request; issue category is login for smart tv.,Low
+TKT0667,20,Regular,Mobile App,Email,Network,51,1,7.1,2,Support request: network on mobile app. Customer describes it as cannot access critical service.,Critical
+TKT0668,20,Regular,Printer,Chat,Payment,94,2,5.1,4,Customer reports payment issue with printer; slow while using the service.,Medium
+TKT0669,18,New,Smart TV,Email,Account,22,10,2.2,1,There is a delayed problem affecting the customer's smart tv related to account.,Medium
+TKT0670,70,Regular,Mobile App,Web,Billing,104,1,3.3,1,Customer needs help because unable to use; issue category is billing for mobile app.,High
+TKT0671,39,New,Smart TV,Chat,Payment,103,11,1.7,4,There is a intermittent problem affecting the customer's smart tv related to payment.,Medium
+TKT0672,55,Regular,Printer,Chat,Payment,22,5,1.5,1,Customer reports payment issue with printer; question while using the service.,Low
+TKT0673,46,Regular,Internet,Chat,Billing,31,9,7.9,1,User contacted support through chat about billing; says the problem is guidance.,Low
+TKT0674,23,Regular,Printer,Web,Login,0,0,0.9,2,Customer reports login issue with printer; how to while using the service.,Low
+TKT0675,26,Regular,Smart TV,Phone,Hardware,26,2,1.7,3,Support request: hardware on smart tv. Customer describes it as repeated failure.,High
+TKT0676,29,Regular,Laptop,Chat,Login,91,7,3.5,5,Customer reports login issue with laptop; confusing while using the service.,Medium
+TKT0677,30,Regular,Payment Gateway,Phone,Billing,15,8,4.5,1,Support request: billing on payment gateway. Customer describes it as failed.,High
+TKT0678,31,Regular,Smart TV,Chat,Account,35,0,1.2,2,Customer reports account issue with smart tv; minor issue while using the service.,Medium
+TKT0679,20,Regular,Printer,Web,Payment,6,10,5.8,3,There is a repeated failure problem affecting the customer's printer related to payment.,High
+TKT0680,24,Regular,Payment Gateway,Phone,Hardware,94,0,4.9,5,User contacted support through phone about hardware; says the problem is question.,Low
+TKT0681,64,Regular,Mobile App,Web,Login,56,9,10.3,5,There is a guidance problem affecting the customer's mobile app related to login.,Low
+TKT0682,32,New,Printer,Phone,Login,12,3,4.6,4,User contacted support through phone about login; says the problem is not working properly.,Medium
+TKT0683,45,Regular,Laptop,Email,Hardware,18,3,6.2,5,Customer needs help because slow; issue category is hardware for laptop.,Medium
+TKT0684,40,Regular,Payment Gateway,Chat,Payment,34,3,2.3,3,User contacted support through chat about payment; says the problem is general help.,Low
+TKT0685,47,Regular,Smart TV,Email,Login,53,2,2.4,3,User contacted support through email about login; says the problem is how to.,Low
+TKT0686,28,Regular,Smart TV,Chat,Account,73,8,1.3,2,Customer reports account issue with smart tv; security breach while using the service.,Critical
+TKT0687,48,Premium,Smart TV,Web,Payment,107,7,2.3,3,Customer reports payment issue with smart tv; confusing while using the service.,Medium
+TKT0688,32,New,Printer,Chat,Hardware,114,9,3.3,2,Support request: hardware on printer. Customer describes it as blocked.,High
+TKT0689,67,New,Internet,Email,Hardware,64,0,9.6,4,Support request: hardware on internet. Customer describes it as cannot access critical service.,Critical
+TKT0690,53,Regular,Printer,Email,Payment,96,0,2.0,4,User contacted support through email about payment; says the problem is slow.,Medium
+TKT0691,48,Regular,Payment Gateway,Chat,Login,85,4,15.6,2,Customer needs help because question; issue category is login for payment gateway.,Low
+TKT0692,63,Premium,Printer,Email,Hardware,51,2,6.6,3,Customer needs help because money deducted twice; issue category is hardware for printer.,Critical
+TKT0693,51,Regular,Mobile App,Email,Account,4,4,5.6,4,There is a urgent problem affecting the customer's mobile app related to account.,High
+TKT0694,39,Regular,Smart TV,Chat,Login,94,0,4.3,5,There is a blocked problem affecting the customer's smart tv related to login.,High
+TKT0695,41,Regular,Mobile App,Web,Billing,46,2,3.7,5,Customer reports billing issue with mobile app; account hacked while using the service.,Critical
+TKT0696,25,Premium,Laptop,Chat,Payment,83,7,2.6,5,User contacted support through chat about payment; says the problem is confusing.,Medium
+TKT0697,61,Regular,Laptop,Phone,Network,54,4,1.1,1,Customer reports network issue with laptop; blocked while using the service.,High
+TKT0698,63,Regular,Internet,Web,Login,68,10,2.1,5,There is a intermittent problem affecting the customer's internet related to login.,Medium
+TKT0699,23,New,Payment Gateway,Email,Hardware,50,2,12.0,3,Customer reports hardware issue with payment gateway; slow while using the service.,Medium
+TKT0700,31,Regular,Payment Gateway,Email,Hardware,66,10,6.3,1,There is a guidance problem affecting the customer's payment gateway related to hardware.,Low
+TKT0701,65,Regular,Printer,Chat,Hardware,82,0,11.9,3,User contacted support through chat about hardware; says the problem is intermittent.,Medium
+TKT0702,59,Regular,Laptop,Phone,Network,100,5,2.6,4,Support request: network on laptop. Customer describes it as general help.,Low
+TKT0703,68,Regular,Smart TV,Web,Billing,39,2,1.7,3,User contacted support through web about billing; says the problem is failed.,High
+TKT0704,28,New,Payment Gateway,Email,Network,79,2,4.3,5,There is a intermittent problem affecting the customer's payment gateway related to network.,Medium
+TKT0705,38,New,Laptop,Chat,Login,73,2,2.1,4,There is a question problem affecting the customer's laptop related to login.,Low
+TKT0706,41,Regular,Laptop,Email,Network,57,8,5.0,2,Support request: network on laptop. Customer describes it as delayed.,Medium
+TKT0707,38,Premium,Mobile App,Web,Payment,19,0,0.9,5,Support request: payment on mobile app. Customer describes it as intermittent.,Medium
+TKT0708,60,Regular,Printer,Phone,Network,18,12,0.5,5,Customer needs help because confusing; issue category is network for printer.,Medium
+TKT0709,53,Premium,Mobile App,Web,Payment,14,4,5.5,1,Customer needs help because minor issue; issue category is payment for mobile app.,Medium
+TKT0710,56,Regular,Laptop,Web,Network,82,3,12.2,5,Support request: network on laptop. Customer describes it as unable to use.,High
+TKT0711,61,New,Payment Gateway,Chat,Billing,85,1,5.7,5,Customer needs help because how to; issue category is billing for payment gateway.,Low
+TKT0712,27,Premium,Payment Gateway,Email,Network,91,6,6.2,3,Customer needs help because how to; issue category is network for payment gateway.,Low
+TKT0713,23,Regular,Payment Gateway,Phone,Hardware,27,11,4.4,4,Customer needs help because confusing; issue category is hardware for payment gateway.,Medium
+TKT0714,44,Premium,Payment Gateway,Chat,Hardware,17,9,4.7,5,Customer reports hardware issue with payment gateway; repeated failure while using the service.,High
+TKT0715,22,Premium,Payment Gateway,Web,Billing,119,9,1.1,4,Customer reports billing issue with payment gateway; information while using the service.,Low
+TKT0716,63,Regular,Printer,Phone,Billing,72,12,2.2,2,User contacted support through phone about billing; says the problem is how to.,Low
+TKT0717,55,Regular,Internet,Phone,Login,38,7,9.6,5,Customer needs help because information; issue category is login for internet.,Low
+TKT0718,48,Regular,Mobile App,Chat,Account,15,10,3.2,3,Customer needs help because general help; issue category is account for mobile app.,Low
+TKT0719,22,New,Printer,Chat,Network,76,11,9.4,3,Support request: network on printer. Customer describes it as how to.,Low
+TKT0720,70,Regular,Internet,Phone,Hardware,15,5,4.6,5,Support request: hardware on internet. Customer describes it as minor issue.,Medium
+TKT0721,47,Regular,Payment Gateway,Chat,Payment,112,11,4.8,2,There is a information problem affecting the customer's payment gateway related to payment.,Low
+TKT0722,36,Regular,Payment Gateway,Phone,Network,37,8,3.2,1,Support request: network on payment gateway. Customer describes it as question.,Low
+TKT0723,52,Regular,Printer,Chat,Billing,41,5,6.9,3,There is a guidance problem affecting the customer's printer related to billing.,Low
+TKT0724,70,New,Printer,Phone,Billing,18,0,8.1,2,Support request: billing on printer. Customer describes it as urgent.,High
+TKT0725,31,Regular,Internet,Web,Payment,19,8,2.1,2,User contacted support through web about payment; says the problem is slow.,Medium
+TKT0726,70,Regular,Smart TV,Email,Login,16,0,1.2,4,There is a unable to use problem affecting the customer's smart tv related to login.,High
+TKT0727,66,Premium,Payment Gateway,Chat,Billing,43,2,0.6,3,Customer reports billing issue with payment gateway; confusing while using the service.,Medium
+TKT0728,62,New,Mobile App,Chat,Account,29,4,6.0,2,User contacted support through chat about account; says the problem is failed.,High
+TKT0729,19,Regular,Mobile App,Web,Login,99,7,5.6,4,Customer reports login issue with mobile app; question while using the service.,Low
+TKT0730,22,Regular,Mobile App,Email,Network,38,10,18.5,1,Customer reports network issue with mobile app; question while using the service.,Low
+TKT0731,60,Regular,Smart TV,Chat,Payment,44,0,4.4,1,User contacted support through chat about payment; says the problem is failed.,High
+TKT0732,57,Regular,Payment Gateway,Phone,Billing,30,8,3.9,5,Customer reports billing issue with payment gateway; repeated failure while using the service.,High
+TKT0733,36,Regular,Smart TV,Email,Account,21,12,5.1,5,Customer reports account issue with smart tv; guidance while using the service.,Low
+TKT0734,41,Premium,Mobile App,Chat,Account,89,9,5.3,2,Customer needs help because data loss; issue category is account for mobile app.,Critical
+TKT0735,31,Premium,Mobile App,Chat,Hardware,65,3,3.6,4,Customer reports hardware issue with mobile app; error while using the service.,High
+TKT0736,49,Regular,Payment Gateway,Email,Billing,97,5,2.2,3,Support request: billing on payment gateway. Customer describes it as failed.,High
+TKT0737,47,Regular,Mobile App,Phone,Hardware,76,11,4.3,3,Customer needs help because urgent; issue category is hardware for mobile app.,High
+TKT0738,22,Premium,Internet,Phone,Hardware,114,12,4.1,4,There is a guidance problem affecting the customer's internet related to hardware.,Low
+TKT0739,51,Regular,Printer,Web,Hardware,84,10,4.1,1,Customer reports hardware issue with printer; how to while using the service.,Low
+TKT0740,41,Regular,Internet,Email,Payment,25,5,7.4,2,Support request: payment on internet. Customer describes it as question.,Low
+TKT0741,49,New,Internet,Email,Hardware,35,12,4.2,5,Support request: hardware on internet. Customer describes it as repeated failure.,High
+TKT0742,43,Regular,Printer,Web,Account,62,8,1.2,3,User contacted support through web about account; says the problem is feature request.,Low
+TKT0743,58,Regular,Mobile App,Email,Hardware,120,2,2.5,1,Customer reports hardware issue with mobile app; failed while using the service.,High
+TKT0744,56,Regular,Mobile App,Web,Payment,86,5,3.6,2,There is a error problem affecting the customer's mobile app related to payment.,High
+TKT0745,68,Regular,Mobile App,Email,Billing,59,3,4.4,3,Customer needs help because error; issue category is billing for mobile app.,High
+TKT0746,19,Premium,Payment Gateway,Phone,Billing,97,0,6.1,4,Customer reports billing issue with payment gateway; confusing while using the service.,Medium
+TKT0747,29,Regular,Payment Gateway,Web,Login,71,10,4.4,3,User contacted support through web about login; says the problem is slow.,Medium
+TKT0748,54,Regular,Laptop,Phone,Hardware,86,7,0.5,5,Support request: hardware on laptop. Customer describes it as slow.,Medium
+TKT0749,49,Regular,Internet,Chat,Hardware,75,6,1.4,5,There is a not working properly problem affecting the customer's internet related to hardware.,Medium
+TKT0750,26,New,Payment Gateway,Phone,Billing,107,5,6.4,3,Support request: billing on payment gateway. Customer describes it as unable to use.,High
+TKT0751,40,Regular,Printer,Phone,Hardware,52,5,3.5,1,User contacted support through phone about hardware; says the problem is information.,Low
+TKT0752,37,Regular,Printer,Phone,Account,14,5,4.7,2,Customer reports account issue with printer; question while using the service.,Low
+TKT0753,50,Regular,Mobile App,Web,Hardware,115,6,3.2,3,Customer reports hardware issue with mobile app; confusing while using the service.,Medium
+TKT0754,42,Premium,Smart TV,Email,Hardware,41,9,2.5,1,Customer needs help because blocked; issue category is hardware for smart tv.,High
+TKT0755,39,Regular,Printer,Chat,Billing,21,9,3.3,3,There is a general help problem affecting the customer's printer related to billing.,Low
+TKT0756,31,Regular,Laptop,Web,Login,36,4,4.7,1,There is a security breach problem affecting the customer's laptop related to login.,Critical
+TKT0757,55,Regular,Internet,Chat,Login,12,9,4.2,3,There is a cannot access critical service problem affecting the customer's internet related to login.,Critical
+TKT0758,59,Regular,Smart TV,Web,Network,105,4,8.0,5,There is a question problem affecting the customer's smart tv related to network.,Low
+TKT0759,57,New,Smart TV,Phone,Hardware,65,7,1.0,5,User contacted support through phone about hardware; says the problem is not working properly.,Medium
+TKT0760,70,Regular,Printer,Chat,Payment,95,7,1.1,3,Support request: payment on printer. Customer describes it as cannot access critical service.,Critical
+TKT0761,27,Regular,Internet,Email,Network,30,2,3.5,3,Customer needs help because error; issue category is network for internet.,High
+TKT0762,59,Premium,Mobile App,Chat,Network,20,4,6.2,5,User contacted support through chat about network; says the problem is not working properly.,Medium
+TKT0763,47,New,Mobile App,Chat,Payment,62,8,7.1,4,Customer needs help because not working properly; issue category is payment for mobile app.,Medium
+TKT0764,34,New,Mobile App,Chat,Payment,101,12,2.6,3,Support request: payment on mobile app. Customer describes it as unable to use.,High
+TKT0765,38,Regular,Mobile App,Web,Login,77,4,0.2,1,Customer needs help because question; issue category is login for mobile app.,Low
+TKT0766,33,Regular,Printer,Email,Account,14,9,2.6,5,Customer reports account issue with printer; money deducted twice while using the service.,Critical
+TKT0767,56,Regular,Smart TV,Phone,Login,15,12,5.6,3,There is a delayed problem affecting the customer's smart tv related to login.,Medium
+TKT0768,45,Premium,Printer,Web,Account,27,2,4.1,1,User contacted support through web about account; says the problem is failed.,High
+TKT0769,49,Regular,Payment Gateway,Web,Billing,68,5,6.3,1,There is a question problem affecting the customer's payment gateway related to billing.,Low
+TKT0770,48,Premium,Internet,Chat,Payment,91,5,9.3,3,Customer reports payment issue with internet; not working properly while using the service.,Medium
+TKT0771,62,Premium,Smart TV,Email,Account,117,12,3.7,2,There is a unable to use problem affecting the customer's smart tv related to account.,High
+TKT0772,52,Premium,Payment Gateway,Phone,Account,110,3,2.9,4,Customer needs help because slow; issue category is account for payment gateway.,Medium
+TKT0773,31,Regular,Internet,Phone,Payment,110,2,1.9,4,There is a information problem affecting the customer's internet related to payment.,Low
+TKT0774,70,Regular,Printer,Web,Network,99,7,1.1,4,Customer needs help because account hacked; issue category is network for printer.,Critical
+TKT0775,62,Premium,Payment Gateway,Web,Login,33,8,0.8,1,There is a money deducted twice problem affecting the customer's payment gateway related to login.,Critical
+TKT0776,59,Regular,Printer,Phone,Login,82,2,2.4,4,User contacted support through phone about login; says the problem is slow.,Medium
+TKT0777,28,Regular,Laptop,Phone,Login,31,8,8.5,2,Support request: login on laptop. Customer describes it as question.,Low
+TKT0778,34,Regular,Payment Gateway,Web,Account,22,10,6.8,5,There is a failed problem affecting the customer's payment gateway related to account.,High
+TKT0779,42,Regular,Laptop,Email,Payment,120,9,2.8,2,Customer reports payment issue with laptop; error while using the service.,High
+TKT0780,34,Premium,Smart TV,Chat,Hardware,89,2,15.7,1,Customer needs help because money deducted twice; issue category is hardware for smart tv.,Critical
+TKT0781,54,New,Smart TV,Phone,Network,15,0,2.5,5,Customer needs help because failed; issue category is network for smart tv.,High
+TKT0782,30,New,Internet,Web,Account,110,12,9.9,3,There is a failed problem affecting the customer's internet related to account.,High
+TKT0783,31,Regular,Internet,Chat,Payment,105,4,11.5,2,Customer needs help because blocked; issue category is payment for internet.,High
+TKT0784,57,Regular,Laptop,Email,Network,57,3,5.8,3,Support request: network on laptop. Customer describes it as guidance.,Low
+TKT0785,62,New,Internet,Email,Payment,50,10,2.3,2,Customer needs help because urgent; issue category is payment for internet.,High
+TKT0786,21,New,Printer,Phone,Billing,42,3,3.1,4,There is a unable to use problem affecting the customer's printer related to billing.,High
+TKT0787,42,New,Printer,Email,Billing,38,6,4.8,3,User contacted support through email about billing; says the problem is security breach.,Critical
+TKT0788,50,Regular,Smart TV,Email,Network,63,5,1.2,4,User contacted support through email about network; says the problem is money deducted twice.,Critical
+TKT0789,20,New,Printer,Web,Login,16,7,1.8,3,There is a information problem affecting the customer's printer related to login.,Low
+TKT0790,38,Regular,Payment Gateway,Phone,Network,55,2,1.6,3,Customer needs help because security breach; issue category is network for payment gateway.,Critical
+TKT0791,32,New,Laptop,Web,Payment,23,0,6.1,4,There is a unable to use problem affecting the customer's laptop related to payment.,High
+TKT0792,46,New,Internet,Web,Hardware,45,11,9.3,5,Customer needs help because question; issue category is hardware for internet.,Low
+TKT0793,36,New,Mobile App,Chat,Login,23,2,6.9,5,There is a delayed problem affecting the customer's mobile app related to login.,Medium
+TKT0794,67,Regular,Printer,Chat,Login,73,2,8.3,4,Customer reports login issue with printer; confusing while using the service.,Medium
+TKT0795,61,Premium,Internet,Email,Login,87,1,2.2,4,There is a information problem affecting the customer's internet related to login.,Low
+TKT0796,63,New,Mobile App,Phone,Login,84,7,3.2,4,There is a intermittent problem affecting the customer's mobile app related to login.,Medium
+TKT0797,46,Premium,Mobile App,Phone,Account,41,11,3.4,5,User contacted support through phone about account; says the problem is confusing.,Medium
+TKT0798,22,Regular,Mobile App,Phone,Login,70,9,5.8,4,Customer reports login issue with mobile app; general help while using the service.,Low
+TKT0799,19,Premium,Laptop,Chat,Hardware,109,3,2.4,2,Customer needs help because slow; issue category is hardware for laptop.,Medium
+TKT0800,65,New,Payment Gateway,Chat,Hardware,103,4,7.9,5,User contacted support through chat about hardware; says the problem is error.,High
+TKT0801,42,Regular,Mobile App,Phone,Hardware,60,4,11.3,5,Support request: hardware on mobile app. Customer describes it as intermittent.,Medium
+TKT0802,45,Regular,Internet,Phone,Hardware,11,0,6.0,5,There is a minor issue problem affecting the customer's internet related to hardware.,Medium
+TKT0803,49,Regular,Printer,Chat,Account,67,10,3.1,5,Customer reports account issue with printer; money deducted twice while using the service.,Critical
+TKT0804,27,Premium,Internet,Email,Hardware,16,10,2.0,3,User contacted support through email about hardware; says the problem is not working properly.,Medium
+TKT0805,24,Regular,Payment Gateway,Email,Login,65,6,1.6,4,Customer reports login issue with payment gateway; confusing while using the service.,Medium
+TKT0806,67,Regular,Printer,Phone,Billing,64,0,0.5,1,Customer needs help because slow; issue category is billing for printer.,Medium
+TKT0807,37,New,Laptop,Web,Hardware,40,9,3.5,4,Customer needs help because general help; issue category is hardware for laptop.,Low
+TKT0808,29,Premium,Payment Gateway,Phone,Payment,10,11,3.3,5,There is a failed problem affecting the customer's payment gateway related to payment.,High
+TKT0809,25,Regular,Mobile App,Web,Login,1,2,7.6,4,Customer needs help because data loss; issue category is login for mobile app.,Critical
+TKT0810,62,Regular,Printer,Web,Billing,86,11,2.6,4,There is a urgent problem affecting the customer's printer related to billing.,High
+TKT0811,30,New,Laptop,Email,Login,109,0,3.7,2,Customer needs help because general help; issue category is login for laptop.,Low
+TKT0812,30,Regular,Printer,Chat,Account,11,4,5.1,4,User contacted support through chat about account; says the problem is blocked.,High
+TKT0813,62,New,Mobile App,Email,Payment,56,7,6.0,4,Customer reports payment issue with mobile app; minor issue while using the service.,Medium
+TKT0814,21,New,Smart TV,Chat,Billing,42,0,7.0,1,Customer needs help because data loss; issue category is billing for smart tv.,Critical
+TKT0815,50,New,Internet,Phone,Hardware,75,11,4.8,5,Customer needs help because data loss; issue category is hardware for internet.,Critical
+TKT0816,22,Regular,Mobile App,Email,Network,34,10,1.2,4,Customer needs help because feature request; issue category is network for mobile app.,Low
+TKT0817,28,Regular,Smart TV,Phone,Hardware,36,11,5.6,2,Customer needs help because question; issue category is hardware for smart tv.,Low
+TKT0818,56,Regular,Laptop,Chat,Account,109,11,2.4,4,User contacted support through chat about account; says the problem is not working properly.,Medium
+TKT0819,65,Premium,Printer,Web,Account,46,12,9.6,4,User contacted support through web about account; says the problem is cannot access critical service.,Critical
+TKT0820,30,Regular,Payment Gateway,Email,Payment,20,9,4.2,4,Customer reports payment issue with payment gateway; failed while using the service.,High
+TKT0821,19,New,Internet,Phone,Billing,45,4,5.0,3,User contacted support through phone about billing; says the problem is unable to use.,High
+TKT0822,25,Premium,Smart TV,Email,Network,79,3,19.5,1,Support request: network on smart tv. Customer describes it as how to.,Low
+TKT0823,35,Regular,Payment Gateway,Phone,Login,114,2,7.1,5,Support request: login on payment gateway. Customer describes it as feature request.,Low
+TKT0824,66,Premium,Printer,Email,Hardware,14,1,5.5,5,Support request: hardware on printer. Customer describes it as error.,High
+TKT0825,25,Regular,Mobile App,Email,Payment,111,3,3.7,3,User contacted support through email about payment; says the problem is repeated failure.,High
+TKT0826,24,Regular,Printer,Web,Hardware,19,10,1.3,3,There is a repeated failure problem affecting the customer's printer related to hardware.,High
+TKT0827,33,Regular,Mobile App,Chat,Hardware,106,12,3.5,4,There is a unable to use problem affecting the customer's mobile app related to hardware.,High
+TKT0828,41,Regular,Laptop,Email,Account,80,10,2.0,2,User contacted support through email about account; says the problem is intermittent.,Medium
+TKT0829,44,Regular,Smart TV,Web,Payment,117,6,12.2,4,Support request: payment on smart tv. Customer describes it as error.,High
+TKT0830,69,Regular,Payment Gateway,Email,Login,66,1,5.6,1,There is a repeated failure problem affecting the customer's payment gateway related to login.,High
+TKT0831,59,New,Laptop,Web,Login,19,9,9.3,1,Support request: login on laptop. Customer describes it as minor issue.,Medium
+TKT0832,37,Premium,Internet,Web,Account,92,11,2.5,3,There is a security breach problem affecting the customer's internet related to account.,Critical
+TKT0833,31,Regular,Payment Gateway,Chat,Hardware,113,8,2.1,5,Support request: hardware on payment gateway. Customer describes it as general help.,Low
+TKT0834,67,Premium,Printer,Phone,Account,25,4,6.6,1,Customer reports account issue with printer; error while using the service.,High
+TKT0835,31,Regular,Internet,Chat,Billing,11,8,1.9,5,There is a not working properly problem affecting the customer's internet related to billing.,Medium
+TKT0836,34,New,Printer,Chat,Billing,30,12,2.9,3,Customer needs help because confusing; issue category is billing for printer.,Medium
+TKT0837,50,Premium,Mobile App,Email,Network,45,1,12.6,1,Customer reports network issue with mobile app; cannot access critical service while using the service.,Critical
+TKT0838,55,Regular,Smart TV,Email,Payment,72,11,3.0,5,Support request: payment on smart tv. Customer describes it as minor issue.,Medium
+TKT0839,61,Regular,Payment Gateway,Phone,Account,17,11,1.1,4,Support request: account on payment gateway. Customer describes it as feature request.,Low
+TKT0840,47,Regular,Mobile App,Phone,Payment,12,2,0.7,4,Customer needs help because urgent; issue category is payment for mobile app.,High
+TKT0841,46,Premium,Mobile App,Web,Hardware,9,5,0.9,5,Customer needs help because guidance; issue category is hardware for mobile app.,Low
+TKT0842,58,Premium,Smart TV,Web,Billing,54,7,9.7,4,Customer needs help because intermittent; issue category is billing for smart tv.,Medium
+TKT0843,63,Regular,Laptop,Chat,Hardware,65,8,2.6,1,User contacted support through chat about hardware; says the problem is failed.,High
+TKT0844,56,Premium,Mobile App,Chat,Network,109,6,19.1,1,Customer reports network issue with mobile app; slow while using the service.,Medium
+TKT0845,37,Regular,Payment Gateway,Email,Login,47,4,11.4,3,Customer needs help because not working properly; issue category is login for payment gateway.,Medium
+TKT0846,37,Regular,Laptop,Chat,Hardware,113,4,14.6,2,User contacted support through chat about hardware; says the problem is question.,Low
+TKT0847,20,New,Internet,Email,Network,53,7,8.4,5,There is a unable to use problem affecting the customer's internet related to network.,High
+TKT0848,26,Regular,Payment Gateway,Web,Account,97,2,6.4,5,Customer needs help because confusing; issue category is account for payment gateway.,Medium
+TKT0849,23,New,Printer,Web,Account,102,9,2.0,5,Customer needs help because urgent; issue category is account for printer.,High
+TKT0850,65,Regular,Internet,Phone,Account,35,10,4.2,1,User contacted support through phone about account; says the problem is intermittent.,Medium
+TKT0851,53,Regular,Smart TV,Phone,Login,10,3,6.8,5,Support request: login on smart tv. Customer describes it as repeated failure.,High
+TKT0852,25,Regular,Mobile App,Chat,Billing,84,8,8.1,2,Customer reports billing issue with mobile app; slow while using the service.,Medium
+TKT0853,23,Premium,Laptop,Chat,Billing,103,8,1.5,5,There is a how to problem affecting the customer's laptop related to billing.,Low
+TKT0854,45,Premium,Mobile App,Web,Login,23,6,3.6,1,Support request: login on mobile app. Customer describes it as not working properly.,Medium
+TKT0855,28,New,Payment Gateway,Email,Login,36,2,3.9,2,There is a confusing problem affecting the customer's payment gateway related to login.,Medium
+TKT0856,21,Premium,Laptop,Phone,Account,78,5,3.8,2,Customer reports account issue with laptop; failed while using the service.,High
+TKT0857,38,New,Payment Gateway,Web,Payment,33,6,1.7,1,Customer reports payment issue with payment gateway; error while using the service.,High
+TKT0858,25,Regular,Smart TV,Chat,Billing,34,0,13.5,3,Customer needs help because how to; issue category is billing for smart tv.,Low
+TKT0859,19,New,Mobile App,Web,Account,34,8,3.5,5,Customer reports account issue with mobile app; delayed while using the service.,Medium
+TKT0860,23,Regular,Smart TV,Chat,Hardware,108,10,1.8,5,User contacted support through chat about hardware; says the problem is how to.,Low
+TKT0861,52,Regular,Laptop,Phone,Payment,54,8,13.7,4,Customer reports payment issue with laptop; failed while using the service.,High
+TKT0862,21,Regular,Internet,Phone,Payment,119,7,11.4,3,Support request: payment on internet. Customer describes it as question.,Low
+TKT0863,55,Premium,Printer,Web,Account,107,8,4.6,3,Customer reports account issue with printer; guidance while using the service.,Low
+TKT0864,25,Regular,Smart TV,Email,Hardware,106,2,2.8,5,There is a general help problem affecting the customer's smart tv related to hardware.,Low
+TKT0865,34,Premium,Laptop,Phone,Network,96,11,0.8,4,There is a cannot access critical service problem affecting the customer's laptop related to network.,Critical
+TKT0866,19,New,Payment Gateway,Phone,Billing,116,11,6.1,2,Customer reports billing issue with payment gateway; information while using the service.,Low
+TKT0867,62,Regular,Mobile App,Email,Hardware,90,7,2.7,4,Support request: hardware on mobile app. Customer describes it as blocked.,High
+TKT0868,61,Regular,Printer,Email,Account,15,5,4.1,4,Support request: account on printer. Customer describes it as how to.,Low
+TKT0869,46,New,Laptop,Email,Network,1,3,12.9,1,There is a delayed problem affecting the customer's laptop related to network.,Medium
+TKT0870,37,New,Printer,Phone,Billing,103,11,2.5,2,User contacted support through phone about billing; says the problem is repeated failure.,High
+TKT0871,56,Regular,Payment Gateway,Email,Account,26,0,5.9,2,Customer needs help because cannot access critical service; issue category is account for payment gateway.,Critical
+TKT0872,65,New,Payment Gateway,Web,Payment,72,10,7.2,5,Support request: payment on payment gateway. Customer describes it as general help.,Low
+TKT0873,54,Regular,Smart TV,Chat,Payment,109,3,9.5,5,There is a information problem affecting the customer's smart tv related to payment.,Low
+TKT0874,52,Premium,Printer,Email,Account,78,4,3.9,5,Customer needs help because general help; issue category is account for printer.,Low
+TKT0875,44,Premium,Internet,Email,Network,35,1,3.5,5,Customer needs help because how to; issue category is network for internet.,Low
+TKT0876,35,Premium,Smart TV,Email,Payment,117,6,3.5,5,Customer needs help because slow; issue category is payment for smart tv.,Medium
+TKT0877,65,Regular,Internet,Chat,Billing,28,11,5.5,4,Customer reports billing issue with internet; slow while using the service.,Medium
+TKT0878,58,Regular,Laptop,Chat,Login,12,0,11.1,4,Customer needs help because cannot access critical service; issue category is login for laptop.,Critical
+TKT0879,48,Premium,Smart TV,Phone,Payment,30,5,3.4,1,There is a unable to use problem affecting the customer's smart tv related to payment.,High
+TKT0880,66,Regular,Laptop,Email,Billing,12,10,0.2,4,Support request: billing on laptop. Customer describes it as intermittent.,Medium
+TKT0881,68,Regular,Mobile App,Email,Account,16,0,7.7,4,Customer reports account issue with mobile app; question while using the service.,Low
+TKT0882,53,New,Printer,Web,Account,6,4,4.4,4,Customer needs help because slow; issue category is account for printer.,Medium
+TKT0883,18,Premium,Internet,Chat,Account,58,6,6.1,4,Customer needs help because feature request; issue category is account for internet.,Low
+TKT0884,47,Regular,Smart TV,Email,Account,66,5,0.9,5,User contacted support through email about account; says the problem is account hacked.,Critical
+TKT0885,26,Regular,Mobile App,Email,Payment,81,8,2.7,3,There is a feature request problem affecting the customer's mobile app related to payment.,Low
+TKT0886,21,New,Printer,Web,Payment,16,4,7.3,5,Customer needs help because slow; issue category is payment for printer.,Medium
+TKT0887,27,Regular,Printer,Phone,Billing,60,4,1.3,5,There is a delayed problem affecting the customer's printer related to billing.,Medium
+TKT0888,21,New,Mobile App,Chat,Billing,54,5,5.9,2,User contacted support through chat about billing; says the problem is confusing.,Medium
+TKT0889,62,Regular,Laptop,Email,Account,88,7,4.1,5,There is a error problem affecting the customer's laptop related to account.,High
+TKT0890,28,Regular,Smart TV,Phone,Hardware,13,7,2.2,1,Customer needs help because complete outage; issue category is hardware for smart tv.,Critical
+TKT0891,31,Regular,Mobile App,Chat,Hardware,30,7,2.1,3,Customer needs help because feature request; issue category is hardware for mobile app.,Low
+TKT0892,19,Regular,Laptop,Email,Login,71,1,1.7,2,There is a information problem affecting the customer's laptop related to login.,Low
+TKT0893,30,New,Printer,Phone,Login,36,2,4.4,2,There is a delayed problem affecting the customer's printer related to login.,Medium
+TKT0894,34,New,Payment Gateway,Chat,Login,116,1,4.8,1,User contacted support through chat about login; says the problem is failed.,High
+TKT0895,33,Premium,Mobile App,Phone,Network,47,12,3.1,3,User contacted support through phone about network; says the problem is intermittent.,Medium
+TKT0896,27,Premium,Smart TV,Web,Login,112,2,1.6,2,User contacted support through web about login; says the problem is account hacked.,Critical
+TKT0897,33,Regular,Printer,Phone,Hardware,117,0,5.7,5,Support request: hardware on printer. Customer describes it as minor issue.,Medium
+TKT0898,21,Regular,Smart TV,Phone,Network,80,12,7.8,3,User contacted support through phone about network; says the problem is guidance.,Low
+TKT0899,68,New,Smart TV,Web,Login,84,9,6.5,1,User contacted support through web about login; says the problem is data loss.,Critical
+TKT0900,38,Regular,Printer,Phone,Hardware,91,5,15.0,5,Customer needs help because delayed; issue category is hardware for printer.,Medium
+TKT0901,68,Regular,Internet,Web,Hardware,74,10,3.6,1,User contacted support through web about hardware; says the problem is repeated failure.,High
+TKT0902,37,Premium,Laptop,Web,Hardware,54,6,10.4,5,User contacted support through web about hardware; says the problem is guidance.,Low
+TKT0903,36,Regular,Payment Gateway,Phone,Payment,56,8,2.4,3,User contacted support through phone about payment; says the problem is account hacked.,Critical
+TKT0904,44,Regular,Internet,Phone,Hardware,47,12,2.1,4,There is a intermittent problem affecting the customer's internet related to hardware.,Medium
+TKT0905,22,Regular,Mobile App,Chat,Network,45,1,4.6,3,Support request: network on mobile app. Customer describes it as general help.,Low
+TKT0906,25,Regular,Printer,Email,Payment,9,5,11.9,1,Support request: payment on printer. Customer describes it as slow.,Medium
+TKT0907,35,Regular,Laptop,Phone,Account,24,11,3.3,5,User contacted support through phone about account; says the problem is general help.,Low
+TKT0908,70,New,Printer,Phone,Network,44,12,0.9,4,Customer needs help because complete outage; issue category is network for printer.,Critical
+TKT0909,43,Regular,Printer,Email,Billing,29,3,7.7,2,Customer needs help because failed; issue category is billing for printer.,High
+TKT0910,68,Regular,Smart TV,Web,Hardware,10,5,3.9,2,Customer needs help because information; issue category is hardware for smart tv.,Low
+TKT0911,19,New,Printer,Web,Hardware,47,2,5.2,5,User contacted support through web about hardware; says the problem is blocked.,High
+TKT0912,39,Regular,Printer,Email,Account,28,6,2.2,4,Customer needs help because not working properly; issue category is account for printer.,Medium
+TKT0913,68,Regular,Printer,Phone,Login,4,2,4.5,2,There is a blocked problem affecting the customer's printer related to login.,High
+TKT0914,22,Premium,Smart TV,Web,Payment,68,6,1.0,2,Customer needs help because intermittent; issue category is payment for smart tv.,Medium
+TKT0915,28,Regular,Smart TV,Web,Network,13,10,13.6,5,User contacted support through web about network; says the problem is question.,Low
+TKT0916,42,New,Printer,Web,Payment,36,3,8.7,2,There is a question problem affecting the customer's printer related to payment.,Low
+TKT0917,28,New,Mobile App,Web,Billing,41,6,4.4,4,User contacted support through web about billing; says the problem is unable to use.,High
+TKT0918,31,Regular,Laptop,Web,Login,16,3,7.6,3,Customer needs help because data loss; issue category is login for laptop.,Critical
+TKT0919,55,New,Printer,Web,Billing,25,8,2.4,4,There is a urgent problem affecting the customer's printer related to billing.,High
+TKT0920,69,New,Laptop,Web,Hardware,31,8,8.5,3,Support request: hardware on laptop. Customer describes it as feature request.,Low
+TKT0921,36,Regular,Internet,Web,Account,82,7,3.2,3,There is a account hacked problem affecting the customer's internet related to account.,Critical
+TKT0922,45,New,Laptop,Web,Billing,58,6,3.0,2,Support request: billing on laptop. Customer describes it as minor issue.,Medium
+TKT0923,58,New,Printer,Email,Payment,68,4,1.8,1,User contacted support through email about payment; says the problem is information.,Low
+TKT0924,50,Premium,Internet,Email,Login,98,12,5.7,3,Customer needs help because account hacked; issue category is login for internet.,Critical
+TKT0925,22,Regular,Payment Gateway,Chat,Hardware,81,11,4.2,4,Customer needs help because slow; issue category is hardware for payment gateway.,Medium
+TKT0926,25,Regular,Internet,Chat,Login,90,2,10.6,3,Customer needs help because not working properly; issue category is login for internet.,Medium
+TKT0927,46,Regular,Mobile App,Email,Payment,17,7,1.6,3,User contacted support through email about payment; says the problem is minor issue.,Medium
+TKT0928,65,New,Mobile App,Email,Login,50,2,5.7,1,Customer reports login issue with mobile app; feature request while using the service.,Low
+TKT0929,20,Regular,Laptop,Web,Payment,114,10,9.3,5,User contacted support through web about payment; says the problem is repeated failure.,High
+TKT0930,21,Regular,Mobile App,Email,Network,76,0,4.8,1,Customer needs help because intermittent; issue category is network for mobile app.,Medium
+TKT0931,19,Premium,Laptop,Phone,Payment,53,0,3.1,1,There is a unable to use problem affecting the customer's laptop related to payment.,High
+TKT0932,28,New,Printer,Email,Login,92,2,4.7,1,Customer needs help because repeated failure; issue category is login for printer.,High
+TKT0933,31,Regular,Payment Gateway,Phone,Payment,119,8,10.0,4,Customer needs help because confusing; issue category is payment for payment gateway.,Medium
+TKT0934,43,Regular,Laptop,Email,Payment,83,5,10.0,1,Customer needs help because question; issue category is payment for laptop.,Low
+TKT0935,57,Regular,Laptop,Email,Network,47,0,3.8,1,User contacted support through email about network; says the problem is general help.,Low
+TKT0936,52,Premium,Smart TV,Web,Login,101,9,9.9,2,There is a minor issue problem affecting the customer's smart tv related to login.,Medium
+TKT0937,61,Premium,Smart TV,Phone,Account,118,12,4.1,2,There is a data loss problem affecting the customer's smart tv related to account.,Critical
+TKT0938,22,Premium,Printer,Phone,Account,42,0,7.5,5,Support request: account on printer. Customer describes it as how to.,Low
+TKT0939,32,Regular,Smart TV,Chat,Account,2,9,6.2,1,There is a slow problem affecting the customer's smart tv related to account.,Medium
+TKT0940,41,Regular,Internet,Chat,Login,63,4,3.0,2,User contacted support through chat about login; says the problem is guidance.,Low
+TKT0941,46,New,Printer,Email,Account,94,5,1.8,2,There is a confusing problem affecting the customer's printer related to account.,Medium
+TKT0942,32,Regular,Mobile App,Web,Network,108,11,9.5,3,There is a slow problem affecting the customer's mobile app related to network.,Medium
+TKT0943,69,Premium,Smart TV,Email,Account,87,11,11.3,2,Support request: account on smart tv. Customer describes it as guidance.,Low
+TKT0944,22,New,Smart TV,Phone,Account,111,7,5.6,1,User contacted support through phone about account; says the problem is account hacked.,Critical
+TKT0945,53,New,Laptop,Chat,Payment,106,12,4.1,2,User contacted support through chat about payment; says the problem is feature request.,Low
+TKT0946,33,Regular,Internet,Web,Account,54,2,1.4,5,User contacted support through web about account; says the problem is delayed.,Medium
+TKT0947,68,Premium,Smart TV,Web,Payment,61,1,9.3,3,Customer needs help because not working properly; issue category is payment for smart tv.,Medium
+TKT0948,45,Regular,Internet,Web,Billing,97,2,5.1,4,Customer reports billing issue with internet; minor issue while using the service.,Medium
+TKT0949,52,Regular,Internet,Email,Network,19,8,3.4,2,There is a blocked problem affecting the customer's internet related to network.,High
+TKT0950,48,Regular,Payment Gateway,Web,Billing,9,5,7.7,2,Customer needs help because confusing; issue category is billing for payment gateway.,Medium
+TKT0951,64,New,Laptop,Email,Billing,47,7,1.2,4,Customer needs help because general help; issue category is billing for laptop.,Low
+TKT0952,55,Regular,Printer,Phone,Network,9,6,1.7,1,Customer reports network issue with printer; cannot access critical service while using the service.,Critical
+TKT0953,67,New,Smart TV,Chat,Hardware,116,12,2.3,3,Support request: hardware on smart tv. Customer describes it as not working properly.,Medium
+TKT0954,45,Regular,Printer,Phone,Account,94,3,6.1,2,Customer needs help because error; issue category is account for printer.,High
+TKT0955,34,Regular,Payment Gateway,Email,Account,77,7,4.8,2,There is a guidance problem affecting the customer's payment gateway related to account.,Low
+TKT0956,63,New,Smart TV,Chat,Login,117,6,6.6,4,Support request: login on smart tv. Customer describes it as general help.,Low
+TKT0957,34,Premium,Mobile App,Chat,Payment,88,4,8.9,5,Support request: payment on mobile app. Customer describes it as data loss.,Critical
+TKT0958,24,Regular,Internet,Phone,Account,81,9,6.7,3,User contacted support through phone about account; says the problem is unable to use.,High
+TKT0959,70,Regular,Laptop,Web,Login,62,0,13.8,1,Customer reports login issue with laptop; guidance while using the service.,Low
+TKT0960,28,Regular,Internet,Web,Account,22,5,8.9,2,User contacted support through web about account; says the problem is error.,High
+TKT0961,30,Regular,Laptop,Email,Payment,7,11,3.8,2,User contacted support through email about payment; says the problem is guidance.,Low
+TKT0962,58,Regular,Internet,Web,Billing,21,1,2.7,3,Customer reports billing issue with internet; question while using the service.,Low
+TKT0963,48,Regular,Payment Gateway,Email,Billing,62,10,3.9,1,Customer reports billing issue with payment gateway; delayed while using the service.,Medium
+TKT0964,42,New,Mobile App,Email,Billing,77,8,6.9,3,Customer needs help because question; issue category is billing for mobile app.,Low
+TKT0965,38,Regular,Payment Gateway,Web,Account,104,3,2.9,3,Customer needs help because not working properly; issue category is account for payment gateway.,Medium
+TKT0966,47,Premium,Mobile App,Phone,Login,111,11,7.0,4,User contacted support through phone about login; says the problem is slow.,Medium
+TKT0967,46,Premium,Mobile App,Phone,Payment,79,10,6.5,4,Support request: payment on mobile app. Customer describes it as information.,Low
+TKT0968,58,Premium,Laptop,Email,Network,46,0,1.8,3,Customer needs help because slow; issue category is network for laptop.,Medium
+TKT0969,45,Regular,Internet,Web,Login,120,7,8.7,1,Customer needs help because information; issue category is login for internet.,Low
+TKT0970,50,Premium,Laptop,Chat,Billing,4,2,5.5,4,Customer reports billing issue with laptop; minor issue while using the service.,Medium
+TKT0971,48,New,Printer,Web,Hardware,84,8,13.4,2,User contacted support through web about hardware; says the problem is slow.,Medium
+TKT0972,28,New,Printer,Email,Account,118,5,4.1,4,There is a question problem affecting the customer's printer related to account.,Low
+TKT0973,60,Premium,Payment Gateway,Web,Account,17,8,3.3,4,Customer reports account issue with payment gateway; question while using the service.,Low
+TKT0974,59,Premium,Payment Gateway,Chat,Billing,43,6,1.6,4,Support request: billing on payment gateway. Customer describes it as unable to use.,High
+TKT0975,23,New,Internet,Chat,Login,14,1,1.6,3,Support request: login on internet. Customer describes it as complete outage.,Critical
+TKT0976,42,Regular,Printer,Email,Payment,73,11,8.0,1,There is a complete outage problem affecting the customer's printer related to payment.,Critical
+TKT0977,67,Premium,Smart TV,Chat,Hardware,46,12,12.5,2,Support request: hardware on smart tv. Customer describes it as information.,Low
+TKT0978,47,New,Smart TV,Chat,Login,40,2,3.8,3,User contacted support through chat about login; says the problem is blocked.,High
+TKT0979,60,Regular,Internet,Chat,Payment,108,12,3.6,1,Support request: payment on internet. Customer describes it as minor issue.,Medium
+TKT0980,48,Regular,Smart TV,Email,Account,80,3,4.4,4,There is a confusing problem affecting the customer's smart tv related to account.,Medium
+TKT0981,70,Premium,Internet,Email,Network,91,3,9.2,2,Customer reports network issue with internet; failed while using the service.,High
+TKT0982,28,Regular,Laptop,Web,Network,2,8,1.8,4,There is a cannot access critical service problem affecting the customer's laptop related to network.,Critical
+TKT0983,51,Regular,Internet,Phone,Hardware,93,4,5.0,3,User contacted support through phone about hardware; says the problem is slow.,Medium
+TKT0984,69,New,Smart TV,Web,Network,6,11,8.2,3,Customer needs help because blocked; issue category is network for smart tv.,High
+TKT0985,27,Regular,Smart TV,Chat,Hardware,26,3,6.0,2,Customer reports hardware issue with smart tv; urgent while using the service.,High
+TKT0986,45,Regular,Smart TV,Email,Payment,86,2,0.1,1,Customer reports payment issue with smart tv; intermittent while using the service.,Medium
+TKT0987,59,Premium,Internet,Chat,Login,43,9,6.8,4,User contacted support through chat about login; says the problem is confusing.,Medium
+TKT0988,49,New,Internet,Chat,Payment,38,11,6.0,5,User contacted support through chat about payment; says the problem is error.,High
+TKT0989,35,Regular,Internet,Email,Account,80,10,10.4,4,There is a error problem affecting the customer's internet related to account.,High
+TKT0990,50,New,Mobile App,Email,Account,28,0,11.8,5,Support request: account on mobile app. Customer describes it as general help.,Low
+TKT0991,29,Regular,Internet,Phone,Login,49,7,10.0,4,There is a security breach problem affecting the customer's internet related to login.,Critical
+TKT0992,43,New,Mobile App,Phone,Billing,104,11,4.4,1,Customer needs help because delayed; issue category is billing for mobile app.,Medium
+TKT0993,63,New,Smart TV,Web,Billing,104,12,0.8,1,User contacted support through web about billing; says the problem is confusing.,Medium
+TKT0994,18,Premium,Mobile App,Chat,Account,71,7,3.6,3,Customer reports account issue with mobile app; money deducted twice while using the service.,Critical
+TKT0995,34,Regular,Smart TV,Chat,Login,108,12,4.3,1,Customer reports login issue with smart tv; feature request while using the service.,Low
+TKT0996,45,Regular,Smart TV,Phone,Billing,120,10,12.4,1,User contacted support through phone about billing; says the problem is money deducted twice.,Critical
+TKT0997,54,Regular,Smart TV,Phone,Hardware,62,11,2.2,3,Support request: hardware on smart tv. Customer describes it as delayed.,Medium
+TKT0998,33,Regular,Payment Gateway,Chat,Account,4,3,1.2,2,There is a account hacked problem affecting the customer's payment gateway related to account.,Critical
+TKT0999,40,Regular,Laptop,Chat,Payment,35,2,2.9,5,Customer needs help because security breach; issue category is payment for laptop.,Critical
+TKT1000,47,Regular,Payment Gateway,Phone,Payment,10,4,2.3,4,User contacted support through phone about payment; says the problem is how to.,Low
